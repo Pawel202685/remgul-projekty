@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>REMGUL – projekty: kalendarz 2027, ulotka, wizytówki</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=Jost:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#14263f;--steel:#335f91;--cyan:#17a3da;--yellow:#f5df12;--ink:#1d2329;--grey:#5f6975;--pale:#eef3f8;--line:#d6dde6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Barlow',sans-serif;color:var(--ink);background:#f6f8fb;line-height:1.55;padding-bottom:90px}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:min(1240px,calc(100% - 40px));margin:0 auto}
+
+  /* nagłówek */
+  header{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  header .wrap{display:flex;align-items:center;gap:36px;padding:34px 0 40px;flex-wrap:wrap}
+  .logo{font-family:'Jost',sans-serif;line-height:1;background:var(--steel);padding:12px 15px 11px;width:170px;flex-shrink:0}
+  .logo .w{display:flex;font-size:44px;line-height:.86;letter-spacing:2px}
+  .logo .w span:nth-child(1){color:var(--yellow)} .logo .w span:nth-child(2){color:#fff} .logo .w span:nth-child(3){color:var(--cyan);margin-right:-2px} .logo .w span:nth-child(4){color:var(--yellow)}
+  .logo .rule{height:2px;background:#fff;margin:8px 0 6px}
+  .logo .sub{font-size:11px;letter-spacing:4px;line-height:1.1}
+  .logo .sub i{display:block;font-style:normal}
+  .logo .sub i:nth-child(1){color:var(--yellow)} .logo .sub i:nth-child(2){color:#fff} .logo .sub i:nth-child(3){color:var(--cyan)}
+  header h1{font-family:'Barlow Condensed';font-weight:800;font-size:clamp(30px,4.6vw,52px);line-height:1;text-transform:uppercase;letter-spacing:1px}
+  header h1 em{font-style:normal;color:var(--yellow)}
+  header p{margin-top:12px;color:#c9d6e6;max-width:620px}
+  .hz{height:10px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 10px,var(--navy) 10px 20px)}
+  .steps{display:flex;gap:10px 28px;flex-wrap:wrap;margin-top:16px;font-size:14px;font-weight:600;color:#fff}
+  .steps span{display:inline-flex;align-items:center;gap:8px}
+  .steps b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--yellow);color:var(--navy);font-size:13px}
+
+  /* sekcje */
+  section{padding:54px 0 10px}
+  .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px;border-bottom:3px solid var(--navy);padding-bottom:12px}
+  .sh h2{font-family:'Barlow Condensed';font-weight:800;font-size:clamp(26px,3vw,36px);text-transform:uppercase;letter-spacing:.5px;color:var(--navy);line-height:1}
+  .sh h2 small{display:block;margin-top:6px;font-family:'Barlow';font-size:15px;font-weight:500;text-transform:none;letter-spacing:0;color:var(--grey)}
+  .qty{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--navy)}
+  .qty select,.qty input{font:inherit;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:#fff;min-width:120px}
+
+  .grid{display:grid;gap:20px}
+  .g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .item{position:relative;background:#fff;border:2px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s,box-shadow .2s,transform .2s;display:flex;flex-direction:column}
+  .item:hover{box-shadow:0 14px 34px -18px rgba(20,38,63,.45);transform:translateY(-2px)}
+  .item.on{border-color:var(--yellow);box-shadow:0 0 0 3px var(--yellow)}
+  .item .pics{display:flex;gap:8px;padding:10px;background:var(--pale);cursor:zoom-in}
+  .item .pics img{flex:1;min-width:0;border-radius:4px;box-shadow:0 2px 10px rgba(0,0,0,.15);background:#fff}
+  .item .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .item h3{font-family:'Barlow Condensed';font-weight:700;font-size:20px;line-height:1.1;color:var(--navy)}
+  .item p{font-size:14px;color:var(--grey);line-height:1.4}
+  .item .act{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 12px;border-radius:8px;font:600 14px 'Barlow';text-decoration:none;cursor:pointer;border:1.5px solid var(--steel);color:var(--steel);background:#fff;transition:.2s}
+  .btn:hover{background:var(--steel);color:#fff}
+  .btn.pick{flex:1;border-color:var(--navy);background:var(--navy);color:#fff}
+  .btn.pick:hover{background:#0c1a2d}
+  .item.on .btn.pick{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+  .badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--yellow);color:var(--navy);font:800 13px 'Barlow Condensed';letter-spacing:1px;text-transform:uppercase;padding:5px 9px;border-radius:6px;display:none}
+  .item.on .badge{display:block}
+
+  /* podsumowanie */
+  #wybor{padding:60px 0 40px}
+  .sum{background:#fff;border:2px solid var(--navy);border-radius:14px;padding:26px;display:grid;grid-template-columns:1.1fr 1fr;gap:30px}
+  .sum h2{font-family:'Barlow Condensed';font-weight:800;font-size:32px;text-transform:uppercase;color:var(--navy);line-height:1;margin-bottom:14px}
+  .sum ul{list-style:none;border-top:1px solid var(--line)}
+  .sum li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}
+  .sum li span{color:var(--grey);font-weight:500}
+  .sum .empty{color:var(--grey);padding:12px 0}
+  .sum label{display:block;font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--grey);margin:14px 0 6px}
+  .sum input,.sum textarea{width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px}
+  .sum textarea{min-height:90px;resize:vertical}
+  .send{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .send .btn{padding:12px}
+  .send .main{grid-column:1/-1;background:var(--yellow);border-color:var(--yellow);color:var(--navy);font-size:17px;font-weight:700}
+  .send .main:hover{background:#e5cf00}
+  .note{font-size:13px;color:var(--grey);margin-top:10px}
+  .dl{margin-top:26px;background:var(--navy);color:#fff;border-radius:14px;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .dl b{font-family:'Barlow Condensed';font-size:24px;letter-spacing:.5px;text-transform:uppercase}
+  .dl p{color:#c9d6e6;font-size:14px}
+  .dl .btn{background:var(--yellow);border-color:var(--yellow);color:var(--navy);font-size:16px;padding:12px 18px}
+
+  /* dolny pasek */
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);color:#fff;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+  .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .bar .c{font-weight:600}
+  .bar .c b{color:var(--yellow);font-size:20px;margin-right:4px}
+  .bar .btn{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+
+  footer{padding:30px 0 20px;color:var(--grey);font-size:13px;text-align:center}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(10,18,30,.94);display:none;align-items:center;justify-content:center;padding:50px 70px}
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;box-shadow:0 10px 50px rgba(0,0,0,.5)}
+  .lb button{position:absolute;background:none;border:0;color:#fff;cursor:pointer;font-size:42px;line-height:1;opacity:.85}
+  .lb .x{top:12px;right:22px}
+  .lb .pv{left:14px;top:50%;transform:translateY(-50%)}
+  .lb .nx{right:14px;top:50%;transform:translateY(-50%)}
+  .lb .cap{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#d6e1ee;font-weight:600}
+  .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--yellow);color:var(--navy);font-weight:700;padding:10px 16px;border-radius:8px;opacity:0;transition:.3s;z-index:60;pointer-events:none}
+  .toast.show{opacity:1}
+
+  @media (max-width:1100px){.g5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media (max-width:760px){
+    .g5{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .g2{grid-template-columns:1fr}
+    .sum{grid-template-columns:1fr}
+    .lb{padding:50px 10px}
+  }
+  @media (max-width:440px){.g5{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><div class="w"><span>R</span><span>E</span><span>M</span><span>Gul</span></div><div class="rule"></div><div class="sub"><i>remonty</i><i>elektryka</i><i>mechanika</i></div></div>
+    <div>
+      <h1>Projekty <em>2027</em> – kalendarz, ulotka, wizytówki</h1>
+      <p>Propozycje materiałów reklamowych dla Serwisu Wózków Widłowych REMGUL. Obejrzyj projekty, zaznacz te, które Ci się podobają, i wyślij odpowiedź.</p>
+      <div class="steps"><span><b>1</b>Obejrzyj i powiększ</span><span><b>2</b>Kliknij „Wybieram”</span><span><b>3</b>Wyślij wybór</span></div>
+    </div>
+  </div>
+  <div class="hz"></div>
+</header>
+
+<main class="wrap">
+  <section id="kalendarz">
+    <div class="sh">
+      <h2>Kalendarz ścienny 2027<small>Format A2 (42 × 59,4 cm), jednostronny – 5 wersji zdjęcia, reszta kalendarza taka sama</small></h2>
+      <label class="qty">Nakład: <select data-qty="Kalendarz A2"><option>do ustalenia</option><option>25 szt.</option><option>50 szt.</option><option>100 szt.</option><option>200 szt.</option></select></label>
+    </div>
+    <div class="grid g5" data-group="kalendarz"></div>
+  </section>
+
+  <section id="ulotka">
+    <div class="sh">
+      <h2>Ulotka A5<small>Dwustronna, 14,8 × 21 cm – przód i tył</small></h2>
+      <label class="qty">Nakład: <select data-qty="Ulotka A5"><option>do ustalenia</option><option>500 szt.</option><option>1000 szt.</option><option>2000 szt.</option><option>5000 szt.</option></select></label>
+    </div>
+    <div class="grid g2" data-group="ulotka"></div>
+  </section>
+
+  <section id="wizytowki">
+    <div class="sh">
+      <h2>Wizytówki<small>90 × 50 mm, dwustronne – 2 wersje kolorystyczne</small></h2>
+      <label class="qty">Nakład: <select data-qty="Wizytówki"><option>do ustalenia</option><option>250 szt.</option><option>500 szt.</option><option>1000 szt.</option></select></label>
+    </div>
+    <div class="grid g2" data-group="wizytowki"></div>
+  </section>
+
+  <section id="wybor">
+    <div class="sum">
+      <div>
+        <h2>Twój wybór</h2>
+        <ul id="sumList"></ul>
+        <label for="uw">Uwagi (np. zmiany w tekstach, inne nakłady)</label>
+        <textarea id="uw" placeholder="Np. w kalendarzu proszę o wersję 2, na wizytówce dodać drugi numer telefonu…"></textarea>
+      </div>
+      <div>
+        <label for="kto">Imię / firma</label>
+        <input id="kto" placeholder="np. Leszek Gul, REMGUL">
+        <div class="send">
+          <button class="btn main" id="share">Wyślij wybór (Messenger, SMS, e-mail…)</button>
+          <button class="btn" id="copy">Kopiuj tekst</button>
+          <a class="btn" id="mail" href="#">E-mail</a>
+          <a class="btn" id="sms" href="#">SMS</a>
+          <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <p class="note">Na telefonie przycisk „Wyślij wybór” otworzy listę aplikacji – wybierz Messengera lub inną. Na komputerze tekst zostanie skopiowany – wklej go w rozmowie.</p>
+      </div>
+    </div>
+    <div class="dl">
+      <div><b>Wszystkie projekty do pobrania</b><p>Pliki PDF do druku: 5 wersji kalendarza, ulotka i 2 wersje wizytówek (ZIP, ok. 18 MB).</p></div>
+      <span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="Remgul-projekty-PDF.zip" download>Pobierz PDF (ZIP)</a><a class="btn" href="Remgul-podglady-JPG.zip" download>Podglądy JPG (ZIP, 4 MB)</a></span>
+    </div>
+  </section>
+</main>
+
+<footer>Projekty poglądowe przygotowane dla Serwisu Wózków Widłowych „REMGUL” Leszek Gul · remgul.pl</footer>
+
+<div class="bar"><div class="wrap"><span class="c"><b id="cnt">0</b>wybranych projektów</span><a class="btn" href="#wybor">Podsumowanie i wysyłka</a></div></div>
+<div class="lb" id="lb"><button class="x" aria-label="Zamknij">×</button><button class="pv" aria-label="Poprzednie">‹</button><img alt=""><button class="nx" aria-label="Następne">›</button><div class="cap"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+  // Odbiorca odpowiedzi (opcjonalnie): wpisz swój e-mail / telefon, a przyciski E-mail / SMS / WhatsApp wyślą wybór od razu do Ciebie.
+  const KONTAKT = { email: '', tel: '' };
+
+  const ITEMS = [
+    { group: 'kalendarz', id: 'k1', name: 'Kalendarz – wersja 1: strój kąpielowy', desc: 'Blondynka w czerwonym, kwiecistym stroju kąpielowym.', imgs: ['img/kalendarz-1.jpg'], pdf: 'pdf/Remgul-kalendarz-2027-A2-wersja-1-stroj-kapielowy.pdf' },
+    { group: 'kalendarz', id: 'k2', name: 'Kalendarz – wersja 2: czarny komplet', desc: 'Brunetka w czarnym dwuczęściowym komplecie.', imgs: ['img/kalendarz-2.jpg'], pdf: 'pdf/Remgul-kalendarz-2027-A2-wersja-2-komplet.pdf' },
+    { group: 'kalendarz', id: 'k3', name: 'Kalendarz – wersja 3: operatorka', desc: 'Operatorka w kamizelce – wersja biznesowa.', imgs: ['img/kalendarz-3.jpg'], pdf: 'pdf/Remgul-kalendarz-2027-A2-wersja-3-operatorka.pdf' },
+    { group: 'kalendarz', id: 'k4', name: 'Kalendarz – wersja 4: granatowy komplet', desc: 'Ruda w granatowym komplecie, w kolorach Remgul.', imgs: ['img/kalendarz-4.jpg'], pdf: 'pdf/Remgul-kalendarz-2027-A2-wersja-4-ruda.pdf' },
+    { group: 'kalendarz', id: 'k5', name: 'Kalendarz – wersja 5: żółte bikini', desc: 'Szczupła blondynka w żółtym bikini, granatowy wózek.', imgs: ['img/kalendarz-5.jpg'], pdf: 'pdf/Remgul-kalendarz-2027-A2-wersja-5-bikini.pdf' },
+    { group: 'ulotka', id: 'u1', name: 'Ulotka A5 – przód i tył', desc: 'Przód: „Wózek stanął? Przyjedziemy i naprawimy.” Tył: pełny zakres usług, marki, części, wynajem i kontakt z kodem QR.', imgs: ['img/ulotka-1.jpg', 'img/ulotka-2.jpg'], pdf: 'pdf/Remgul-ulotka-A5.pdf' },
+    { group: 'wizytowki', id: 'w1', name: 'Wizytówka – wersja A (granatowa)', desc: 'Przód granatowy z logo i pasem ostrzegawczym, tył biały z danymi i kodem QR.', imgs: ['img/wizytowka-a-1.jpg', 'img/wizytowka-a-2.jpg'], pdf: 'pdf/Remgul-wizytowka-wersja-A.pdf' },
+    { group: 'wizytowki', id: 'w2', name: 'Wizytówka – wersja B (jasna)', desc: 'Przód jasny z żółtym akcentem, tył granatowy z danymi i kodem QR.', imgs: ['img/wizytowka-b-1.jpg', 'img/wizytowka-b-2.jpg'], pdf: 'pdf/Remgul-wizytowka-wersja-B.pdf' }
+  ];
+  const QTY_KEY = { kalendarz: 'Kalendarz A2', ulotka: 'Ulotka A5', wizytowki: 'Wizytówki' };
+  const picked = new Set(JSON.parse(localStorage.getItem('remgul-wybor') || '[]'));
+
+  // karty projektów
+  ITEMS.forEach((it, idx) => {
+    const box = document.querySelector(`[data-group="${it.group}"]`);
+    box.insertAdjacentHTML('beforeend', `
+      <article class="item${picked.has(it.id) ? ' on' : ''}" data-id="${it.id}">
+        <span class="badge">✓ Wybrane</span>
+        <div class="pics" data-idx="${idx}">${it.imgs.map(s => `<img src="${s}" alt="${it.name}" loading="lazy">`).join('')}</div>
+        <div class="body">
+          <h3>${it.name}</h3>
+          <p>${it.desc}</p>
+          <div class="act">
+            <button class="btn pick" type="button">${picked.has(it.id) ? '✓ Wybrane' : 'Wybieram'}</button>
+            <a class="btn" href="${it.pdf}" download title="Pobierz PDF do druku">PDF</a>
+          </div>
+        </div>
+      </article>`);
+  });
+
+  const $ = s => document.querySelector(s);
+  function text() {
+    const lines = ['Wybór projektów REMGUL 2027:'];
+    ITEMS.filter(i => picked.has(i.id)).forEach(i => {
+      const q = document.querySelector(`[data-qty="${QTY_KEY[i.group]}"]`).value;
+      lines.push(`• ${i.name} – nakład: ${q}`);
+    });
+    if (lines.length === 1) lines.push('(nic nie wybrano)');
+    const uw = $('#uw').value.trim(), kto = $('#kto').value.trim();
+    if (uw) lines.push('', 'Uwagi: ' + uw);
+    if (kto) lines.push('', 'Od: ' + kto);
+    return lines.join('\n');
+  }
+  function refresh() {
+    document.querySelectorAll('.item').forEach(el => {
+      const on = picked.has(el.dataset.id);
+      el.classList.toggle('on', on);
+      el.querySelector('.pick').textContent = on ? '✓ Wybrane' : 'Wybieram';
+    });
+    $('#cnt').textContent = picked.size;
+    const list = ITEMS.filter(i => picked.has(i.id));
+    $('#sumList').innerHTML = list.length ? list.map(i => `<li>${i.name}<span>${document.querySelector(`[data-qty="${QTY_KEY[i.group]}"]`).value}</span></li>`).join('') : '<li class="empty">Nic jeszcze nie wybrano – kliknij „Wybieram” przy projekcie.</li>';
+    const t = encodeURIComponent(text());
+    $('#mail').href = `mailto:${KONTAKT.email}?subject=${encodeURIComponent('Wybór projektów REMGUL 2027')}&body=${t}`;
+    $('#sms').href = `sms:${KONTAKT.tel}?&body=${t}`;
+    $('#wa').href = KONTAKT.tel ? `https://wa.me/${KONTAKT.tel.replace(/\D/g, '')}?text=${t}` : `https://wa.me/?text=${t}`;
+    localStorage.setItem('remgul-wybor', JSON.stringify([...picked]));
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.pick');
+    if (b) { const id = b.closest('.item').dataset.id; picked.has(id) ? picked.delete(id) : picked.add(id); refresh(); }
+  });
+  document.querySelectorAll('[data-qty]').forEach(s => s.addEventListener('change', refresh));
+  ['#uw', '#kto'].forEach(s => $(s).addEventListener('input', refresh));
+
+  const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2200); };
+  const copy = async () => { try { await navigator.clipboard.writeText(text()); toast('Skopiowano – wklej w Messengerze'); } catch (e) { prompt('Skopiuj tekst:', text()); } };
+  $('#copy').addEventListener('click', copy);
+  $('#share').addEventListener('click', async () => {
+    if (navigator.share) { try { await navigator.share({ title: 'Wybór projektów REMGUL 2027', text: text() }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    copy();
+  });
+
+  // lightbox
+  const lb = $('#lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.cap');
+  const all = ITEMS.flatMap(it => it.imgs.map((src, k) => ({ src, cap: it.name + (it.imgs.length > 1 ? (k ? ' – tył' : ' – przód') : '') })));
+  let cur = 0;
+  const show = i => { cur = (i + all.length) % all.length; lbImg.src = all[cur].src; lbCap.textContent = all[cur].cap; lb.classList.add('open'); };
+  document.addEventListener('click', e => {
+    const im = e.target.closest('.pics img');
+    if (im) show(all.findIndex(a => im.getAttribute('src') === a.src));
+  });
+  lb.querySelector('.x').onclick = () => lb.classList.remove('open');
+  lb.querySelector('.pv').onclick = e => { e.stopPropagation(); show(cur - 1); };
+  lb.querySelector('.nx').onclick = e => { e.stopPropagation(); show(cur + 1); };
+  lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+  addEventListener('keydown', e => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') lb.classList.remove('open'); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+
+  refresh();
+</script>
+</body>
+</html>
