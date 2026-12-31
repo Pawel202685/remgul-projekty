@@ -233,6 +233,7 @@ h1: Wymiana kół i opon w wózkach widłowych
 zajawka: Wymiana kół nośnych, łożysk i ogumienia.
 title: Wymiana opon i kół w wózkach widłowych | REMGul
 opis: Opony, koła nośne, rolki i łożyska do wózków widłowych i paletowych. Dobór i wymiana: Stalowa Wola, Tarnobrzeg, Sandomierz i okolice.
+fraza: wymiana opon w wózkach widłowych
 rysunek: kola
 powiazane: serwis-mechaniczny, przeglady-udt, serwis-hydrauliki, wynajem
 poradniki: poradnik-opony, poradnik-kontrola, poradnik-udzwig
@@ -398,6 +399,7 @@ h1: Przeglądy wózków widłowych i przygotowanie do badania UDT
 zajawka: Przegląd wózka widłowego i przygotowanie go do badania.
 title: Przegląd wózka widłowego przed badaniem UDT | REMGul
 opis: Przegląd techniczny wózka widłowego, usunięcie usterek i przygotowanie do badania UDT. Stalowa Wola, Tarnobrzeg, Sandomierz i okolice.
+fraza: przegląd wózka widłowego UDT
 rysunek: udt
 powiazane: serwis-mechaniczny, serwis-hydrauliki, wymiana-kol, sprzedaz
 poradniki: poradnik-udt, poradnik-kontrola, poradnik-lancuchy
@@ -456,6 +458,7 @@ h1: Malowanie i renowacja wózków widłowych
 zajawka: Odświeżenie wózka widłowego po latach pracy, zabezpieczenie i naprawy spawalnicze.
 title: Malowanie i renowacja wózków widłowych | REMGul
 opis: Malowanie, renowacja i naprawy spawalnicze wózków widłowych. Zabezpieczenie przed korozją. Stalowa Wola, Tarnobrzeg, Sandomierz.
+fraza: malowanie wózków widłowych
 rysunek: malowanie
 powiazane: serwis-mechaniczny, sprzedaz, przeglady-udt, serwis-hydrauliki
 poradniki: poradnik-uzywany, poradnik-zima, poradnik-kontrola

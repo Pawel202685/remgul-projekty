@@ -62,6 +62,7 @@ h1: Serwis i naprawa Melexów
 zajawka: Naprawiamy Melexy i podobne pojazdy elektryczne, które wożą gości, towar albo pracowników.
 title: Serwis i naprawa Melexów, sterowniki i akumulatory | REMGul
 opis: Naprawa Melexów i pojazdów elektrycznych: sterowniki, napęd, akumulatory, ładowanie, hamulce. Stalowa Wola, Tarnobrzeg, Sandomierz.
+fraza: serwis melexów
 rysunek: melex
 powiazane: serwis-elektronika, regeneracja-akumulatorow, serwis-elektryka, wymiana-kol
 poradniki: poradnik-melex, poradnik-bateria, poradnik-kody-bledow
@@ -239,6 +240,7 @@ h1: Kontakt i dojazd do serwisu REMGul
 zajawka: Najszybciej przez telefon. Zdjęcie usterki lub tabliczki znamionowej możesz wysłać e-mailem.
 title: Kontakt i dojazd: Zaleszany, ul. Wólka 2 | REMGul
 opis: Serwis wózków widłowych REMGul: ul. Wólka 2, 37-415 Zaleszany. Tel. 789 067 862. Dojazd: Stalowa Wola, Tarnobrzeg, Sandomierz.
+fraza: kontakt i dojazd
 rysunek:
 ---
 {{KONTAKT}}
