@@ -35,7 +35,7 @@ Wózki podnośnikowe z mechanicznym podnoszeniem podlegają dozorowi technicznem
 
 - **Naprawa.** Obsługujemy wózki wszystkich marek. Zobacz [zakres serwisu](uslugi).
 - **Wynajem.** Przydaje się na czas naprawy i w sezonie. Sprawdź [wynajem wózków widłowych](wynajem).
-- **Zakup.** Mamy [używane wózki widłowe, baterie i części](sprzedaz).
+- **Zakup.** Mamy [używane wózki widłowe, baterie i części](sprzedaz). Zobacz też, [co sprawdzić w używanym wózku po zakupie](wozek-uzywany).
 
 ## Częste pytania
 
@@ -213,6 +213,67 @@ Zwykle to zły pomysł. Jest duży, wydziela spaliny, a bieżnik szybko ściera 
 ? Czym różni się od podnośnika teleskopowego?
 Wózek podnosi ładunek na maszcie, tuż przed sobą. [Teleskop](podnosnik-teleskopowy) sięga wysięgnikiem do przodu.
 
+=== wozek-uzywany
+typ: wozek
+nazwa: Używane wózki widłowe
+h1: Używane wózki widłowe: serwis po zakupie i typowe usterki
+zajawka: Kupiłeś używany wózek albo masz starszą maszynę? Sprawdź, od czego zacząć i co zużywa się najszybciej.
+title: Używane wózki widłowe: serwis, usterki, przegląd | REMGul
+opis: Serwis używanych wózków widłowych: pierwszy przegląd po zakupie, typowe usterki starszych maszyn, UDT i części nowe lub używane.
+rysunek: w-uzywany
+powiazane: sprzedaz, przeglady-udt, serwis-mechaniczny, regeneracja-akumulatorow
+poradniki: poradnik-uzywany, poradnik-udt, poradnik-lancuchy
+---
+Używany wózek widłowy potrafi dobrze służyć przez lata, jeśli od początku znasz jego stan. Poprzedni właściciel rzadko przekazuje pełną historię, dlatego po zakupie najlepiej założyć, że nie wiesz nic, i sprawdzić maszynę od zera.
+
+## Pierwszy przegląd po zakupie
+
+1. **Bezpieczeństwo.** Hamulce, układ kierowniczy, widły, łańcuchy, osłona operatora i pas.
+2. **Płyny i filtry.** Wymień te, których wieku nie znasz. To punkt odniesienia dla kolejnych terminów.
+3. **Zasilanie.** W wózku elektrycznym pomiar ogniw i ładowarki, w spalinowym kontrola silnika, chłodzenia i gazu.
+4. **Hydraulika.** Test opadania wideł, wycieki, stan tłoczysk.
+5. **Elektronika.** Odczyt zapisanych błędów, także tych, które teraz nie są aktywne.
+6. **Dokumenty.** Numer fabryczny, instrukcja, dziennik konserwacji i sprawy z UDT.
+
+## Typowe usterki starszych wózków
+
+| Objaw | Najczęstsza przyczyna |
+| Wózek krótko pracuje na baterii | Zużyte ogniwa lub niedopasowana ładowarka |
+| Maszt szarpie i stuka | Rolki, ślizgi, wydłużone łańcuchy |
+| Błędy pojawiają się losowo | Utlenione złącza, prowizoryczne naprawy przewodów |
+| Olej w kilku miejscach | Stwardniałe uszczelnienia |
+| Luzy w kierowaniu | Sworznie, łożyska, końcówki drążków |
+| Słabe hamulce | Zużyte okładziny, stary płyn, zapieczone cylinderki |
+
+!! Zwróć uwagę na ślady spawania na widłach i maszcie. Takiego wózka nie używaj, dopóki nie oceni go fachowiec.
+
+## Co i kiedy serwisować
+
+- **Codziennie:** pełny obchód przed pracą. W starszym wózku drobny objaw szybciej zmienia się w awarię.
+- **Przez pierwsze tygodnie:** notuj wycieki, dźwięki i kody błędów. Tak poznasz maszynę.
+- **W terminach konserwacji:** smarowanie, łańcuchy, hamulce, przewody i styki.
+- **Raz w roku:** szerszy przegląd z pomiarem wideł, łańcuchów i baterii.
+
+## UDT i resurs
+
+Po zakupie zgłoś zmianę eksploatującego do UDT i sprawdź datę następnego badania. Ustal też resurs, czyli zaprojektowany zapas pracy maszyny. Jeżeli się wyczerpał, potrzebna jest ocena stanu technicznego. Terminy opisujemy na stronie [Przeglądy i przygotowanie do UDT](przeglady-udt).
+
+## Dlaczego warto naprawiać starszy wózek
+
+Prostsza budowa często oznacza łatwiejszą naprawę, a do popularnych modeli można dobrać części używane. Są też granice: gdy koszt zbliża się do wartości maszyny, powiemy o tym przed rozpoczęciem pracy. Zniszczoną karoserię możemy [odnowić i pomalować](malowanie).
+
+## Szukasz używanego wózka?
+
+Sprzedajemy [używane wózki widłowe, baterie i części](sprzedaz). Zanim kupisz gdziekolwiek, przejdź przez naszą [listę kontrolną](poradnik-uzywany). Możesz też najpierw [wynająć wózek](wynajem) i sprawdzić, jaki typ pasuje do Twojej pracy.
+
+## Częste pytania
+
+? Czy naprawiacie wózki kupione gdzie indziej?
+Tak, wszystkich marek i niezależnie od tego, kto je sprzedał.
+
+? Czy są jeszcze części do starych modeli?
+Do wielu tak, nowe lub używane. Potrzebujemy danych z tabliczki znamionowej, żeby to sprawdzić.
+
 === wozek-reach-truck
 typ: wozek
 nazwa: Wózki widłowe Reach Truck
@@ -321,7 +382,7 @@ Tylko wtedy, gdy pozwalają na to nośność rampy, nachylenie i instrukcja wóz
 
 === wozek-paletowy-z-masztem
 typ: wozek
-nazwa: Wózki paletowe z masztem
+nazwa: Wózki paletowe elektryczne z masztem
 h1: Elektryczne wózki paletowe z masztem: serwis i przeglądy
 zajawka: Sztaplarka, czyli paleciak, który podnosi na regał. Ma maszt i łańcuch, więc wymaga więcej uwagi.
 title: Serwis wózków paletowych z masztem, sztaplarki | REMGul
@@ -440,7 +501,7 @@ Zadzwoń i podaj markę oraz objaw. Powiemy, czy naprawa ma sens. Najwygodniej p
 
 === wozek-boczny
 typ: wozek
-nazwa: Wózki boczne i czterokierunkowe
+nazwa: Wózki widłowe boczne czterokierunkowe
 h1: Wózki widłowe boczne i czterokierunkowe: serwis
 zajawka: Do rur, profili i drewna. Mają nietypową budowę, więc liczy się dobra diagnoza.
 title: Serwis wózków bocznych i czterokierunkowych | REMGul
@@ -555,7 +616,7 @@ Tak. Każdy osprzęt ma własną masę i własny diagram.
 
 === podest-ruchomy
 typ: wozek
-nazwa: Platformy robocze
+nazwa: Platformy robocze, podesty ruchome
 h1: Platformy robocze i podesty ruchome: usterki i obsługa
 zajawka: Podnoszą ludzi, więc bezpieczeństwo jest na pierwszym miejscu. Co sprawdzać i kiedy nie wjeżdżać w górę.
 title: Platformy robocze, podesty ruchome: usterki i obsługa | REMGul

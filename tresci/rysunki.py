@@ -43,6 +43,7 @@ R["malowanie"]='<path d="M60 232H250" class="g"/><rect x="70" y="50" width="210"
 _koz=lambda x,y,r,s: _k(x,y,r,"o")+_k(x,y,s)
 R["wozki"]=R["mechanika"]
 R["w-elektryczny"]=R["mechanika"]+_p("M352 162L326 200H343L336 232L368 190H350Z","f")
+R["w-uzywany"]=R["mechanika"]+_p("M318 176L340 200L388 128","g")
 R["w-spalinowy"]=R["mechanika"]+_r(300,100,88,32,16,"a o")+_p("M318 100V132M370 100V132","a")
 R["w-terenowy"]=(_r(118,28,28,214,4)+_p("M118 132H100V206H118M100 206L10 220V230H100")+_p("M176 60H276L300 146M176 60V150")
   +_p("M150 150H222L234 176H276M276 146H372Q386 146 386 160V206H372")+_koz(210,216,60,22)+_koz(338,232,46,16)

@@ -42,6 +42,7 @@ tbody th{font-weight:600;color:var(--granat);width:38%}
 .spis>a{--tlo:#fff;display:flex;gap:1.75rem;align-items:center;padding:1.4rem 0;border-top:2px solid var(--granat);color:inherit;text-decoration:none}
 .spis .rysu,.spis .melex{flex:none;width:7.5rem;height:auto;color:var(--granat)}
 .spis .rysu .d{display:none}
+.spis>a:nth-child(odd):last-child{border-bottom:0}
 .spis strong{display:block;font:700 1.75rem/1.08 var(--tyt);color:var(--granat)}
 .spis span span{display:block;color:var(--cichy);margin-top:.35rem;line-height:1.45}
 .spis>a:hover strong{text-decoration:underline;text-decoration-color:var(--zolty);text-decoration-thickness:.12em;text-underline-offset:.15em}
@@ -83,6 +84,7 @@ tbody th{font-weight:600;color:var(--granat);width:38%}
 .spis,.powi,.kont{grid-template-columns:1fr}
 .spis>a{gap:1.1rem;padding:1.15rem 0;align-items:flex-start}
 .spis .rysu,.spis .melex{width:4.75rem}
+.spis>a:nth-child(odd):last-child{border-bottom:0}
 .spis strong{font-size:1.5rem}
 .ukl{gap:2rem}
 .ukl aside ul{columns:1}
