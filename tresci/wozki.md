@@ -53,6 +53,9 @@ zajawka: Ciche i bez spalin. Ich kondycja zależy głównie od baterii, styków 
 title: Serwis wózków widłowych elektrycznych, usterki | REMGul
 opis: Serwis elektrycznych wózków widłowych: bateria, sterownik, silnik, hydraulika. Typowe usterki, plan przeglądów i wynajem. Stalowa Wola i okolice.
 rysunek: w-elektryczny
+zdjecie: serwis-wozek-widlowy-elektryczny
+alt: Elektryczny wózek widłowy z masztem i widłami, widok z boku
+fraza: serwis wózków widłowych elektrycznych
 powiazane: regeneracja-akumulatorow, serwis-elektronika, serwis-elektryka, wynajem
 poradniki: poradnik-bateria, poradnik-kody-bledow, poradnik-wybor
 ---
@@ -107,6 +110,9 @@ zajawka: Mocne i gotowe do długiej pracy. Potrzebują regularnej obsługi silni
 title: Serwis wózków widłowych spalinowych, diesel i LPG | REMGul
 opis: Serwis wózków widłowych diesel i LPG: silnik, gaz, chłodzenie, napęd, hydraulika. Typowe usterki, terminy obsługi i wynajem.
 rysunek: w-spalinowy
+zdjecie: serwis-wozek-widlowy-spalinowy
+alt: Spalinowy wózek widłowy z silnikiem Diesla wiezie ładunek na palecie w hali
+fraza: serwis wózków widłowych spalinowych
 powiazane: instalacje-gazowe, serwis-mechaniczny, serwis-hydrauliki, wynajem
 poradniki: poradnik-gaz, poradnik-wybor, poradnik-zima
 ---
@@ -162,6 +168,9 @@ zajawka: Praca w błocie, kurzu i na nierównościach. Tu najwięcej znosi podwo
 title: Serwis wózków widłowych terenowych, usterki | REMGul
 opis: Serwis terenowych wózków widłowych: napęd 4x4, mosty, zwolnice, opony, maszt i hydraulika. Typowe usterki i plan obsługi po pracy w błocie.
 rysunek: w-terenowy
+zdjecie: serwis-wozek-widlowy-terenowy
+alt: Terenowy wózek widłowy na dużych oponach na placu tartaku
+fraza: serwis wózków widłowych terenowych
 powiazane: serwis-mechaniczny, wymiana-kol, serwis-hydrauliki, wynajem
 poradniki: poradnik-opony, poradnik-udzwig, poradnik-kontrola
 ---
@@ -221,6 +230,9 @@ zajawka: Kupiłeś używany wózek albo masz starszą maszynę? Sprawdź, od cze
 title: Serwis używanych wózków widłowych, przegląd | REMGul
 opis: Serwis używanych wózków widłowych: pierwszy przegląd po zakupie, typowe usterki starszych maszyn, UDT i części nowe lub używane.
 rysunek: w-uzywany
+zdjecie: serwis-uzywany-wozek-widlowy
+alt: Używany wózek widłowy ze śladami pracy w hali warsztatowej
+fraza: serwis używanych wózków widłowych
 powiazane: sprzedaz, przeglady-udt, serwis-mechaniczny, regeneracja-akumulatorow
 poradniki: poradnik-uzywany, poradnik-udt, poradnik-lancuchy
 ---
@@ -282,6 +294,9 @@ zajawka: Wysoki maszt, wąskie alejki i dużo elektroniki. Liczy się tu każdy 
 title: Serwis wózków reach truck, wysoki skład | REMGul
 opis: Serwis wózków reach truck: maszt, wysuw, koła, elektronika i bateria. Typowe usterki wózków wysokiego składowania i terminy przeglądów.
 rysunek: w-reach
+zdjecie: serwis-wozek-reach-truck
+alt: Wózek widłowy reach truck z wysokim masztem do regałów wysokiego składowania
+fraza: serwis wózków reach truck
 powiazane: serwis-elektronika, serwis-mechaniczny, wymiana-kol, regeneracja-akumulatorow
 poradniki: poradnik-lancuchy, poradnik-opadajace-widly, poradnik-kody-bledow
 ---
@@ -335,6 +350,9 @@ zajawka: Popularne „paleciaki” z napędem. Najczęściej zużywają się rol
 title: Serwis elektrycznych wózków paletowych, naprawa | REMGul
 opis: Naprawa elektrycznych wózków paletowych: dyszel, rolki, koło napędowe, bateria, sterownik. Typowe usterki i obsługa paleciaka elektrycznego.
 rysunek: paletowy
+zdjecie: serwis-wozek-paletowy-elektryczny
+alt: Elektryczny wózek paletowy prowadzony dyszlem w magazynie
+fraza: serwis elektrycznych wózków paletowych
 powiazane: wymiana-kol, serwis-elektronika, serwis-elektryka, wynajem
 poradniki: poradnik-bateria, poradnik-wozek-stanal, poradnik-wynajem
 ---
@@ -388,6 +406,9 @@ zajawka: Sztaplarka, czyli paleciak, który podnosi na regał. Ma maszt i łańc
 title: Serwis wózków paletowych z masztem, sztaplarki | REMGul
 opis: Serwis elektrycznych wózków paletowych z masztem: łańcuch, siłownik, dyszel, bateria. Usterki, terminy UDT i obsługa sztaplarki.
 rysunek: w-zmasztem
+zdjecie: serwis-wozek-paletowy-elektryczny-z-masztem
+alt: Elektryczny wózek paletowy z masztem i dyszlem do układania palet
+fraza: serwis wózków paletowych z masztem
 powiazane: serwis-hydrauliki, przeglady-udt, serwis-elektronika, wynajem
 poradniki: poradnik-opadajace-widly, poradnik-lancuchy, poradnik-udt
 ---
@@ -447,6 +468,9 @@ zajawka: Prosty sprzęt, który potrafi służyć latami. Zwykle wystarczą rolk
 title: Naprawa ręcznych wózków paletowych, paleciaki | REMGul
 opis: Paleciak nie podnosi lub opada? Sprawdź przyczyny, odpowietrzanie, wymianę rolek i olej. Naprawa i wypożyczenie ręcznych wózków paletowych.
 rysunek: w-reczny
+zdjecie: naprawa-wozek-paletowy-reczny
+alt: Ręczny wózek paletowy, tak zwany paleciak, z dyszlem i widłami
+fraza: naprawa wózków paletowych ręcznych
 powiazane: wymiana-kol, serwis-hydrauliki, sprzedaz, wynajem
 poradniki: poradnik-opony, poradnik-wyciek, poradnik-wynajem
 ---
@@ -507,6 +531,9 @@ zajawka: Do rur, profili i drewna. Mają nietypową budowę, więc liczy się do
 title: Serwis wózków bocznych i czterokierunkowych | REMGul
 opis: Serwis wózków widłowych bocznych i czterokierunkowych: skręt kół, wysuw masztu, hydraulika i opony. Typowe usterki i plan obsługi.
 rysunek: w-boczny
+zdjecie: serwis-wozek-widlowy-boczny-czterokierunkowy
+alt: Czterokierunkowy wózek widłowy z kabiną przy stosach długich elementów w hali
+fraza: serwis wózków widłowych bocznych
 powiazane: serwis-hydrauliki, wymiana-kol, serwis-elektronika, serwis-mechaniczny
 poradniki: poradnik-udzwig, poradnik-wyciek, poradnik-opony
 ---
@@ -566,6 +593,9 @@ zajawka: Wysięgnik sięga wysoko i daleko. Najważniejsze są ślizgi, hydrauli
 title: Podnośniki i ładowarki teleskopowe: serwis, usterki | REMGul
 opis: Ładowarka teleskopowa: typowe usterki wysięgnika, hydrauliki i czujników, codzienna kontrola, terminy UDT i uprawnienia operatora.
 rysunek: w-teleskop
+zdjecie: serwis-podnosnik-teleskopowy
+alt: Podnośnik teleskopowy z wysuniętym ramieniem i widłami na placu budowy
+fraza: serwis podnośników teleskopowych
 powiazane: serwis-hydrauliki, serwis-elektryka, wymiana-kol, przeglady-udt
 poradniki: poradnik-udzwig, poradnik-wyciek, poradnik-udt
 ---
@@ -622,6 +652,9 @@ zajawka: Podnoszą ludzi, więc bezpieczeństwo jest na pierwszym miejscu. Co sp
 title: Platformy robocze, podesty ruchome: usterki i obsługa | REMGul
 opis: Podest nożycowy lub przegubowy nie podnosi? Typowe usterki platform roboczych, kontrola przed pracą, baterie i przeglądy UDT.
 rysunek: w-podest
+zdjecie: platforma-robocza-podest-nozycowy
+alt: Nożycowa platforma robocza, podest ruchomy z barierkami
+fraza: serwis platform roboczych
 powiazane: regeneracja-akumulatorow, serwis-elektryka, serwis-hydrauliki, przeglady-udt
 poradniki: poradnik-bateria, poradnik-wyciek, poradnik-kody-bledow
 ---

@@ -242,3 +242,79 @@ opis: Serwis wózków widłowych REMGul: ul. Wólka 2, 37-415 Zaleszany. Tel. 78
 rysunek:
 ---
 {{KONTAKT}}
+
+=== polityka-prywatnosci
+typ: prawne
+nazwa: Polityka prywatności
+h1: Polityka prywatności i pliki cookies
+zajawka: Co dzieje się z Twoimi danymi, gdy dzwonisz, piszesz albo przeglądasz tę stronę.
+title: Polityka prywatności i pliki cookies | REMGul
+opis: Kto odpowiada za Twoje dane, po co je przetwarzamy, jak długo je trzymamy i czy strona remgul.pl używa plików cookies. Twoje prawa według RODO.
+rysunek:
+fraza: polityka prywatności
+---
+Najkrócej: ta strona nie śledzi odwiedzających. Nie ma na niej statystyk, reklam ani formularzy, a podczas zwykłego przeglądania nie zapisujemy w Twoim urządzeniu plików cookies. Dane, które podajesz telefonicznie lub e-mailem, służą nam do kontaktu i wykonania usługi.
+
+## Kto odpowiada za Twoje dane
+
+Administratorem danych jest Leszek Gul, prowadzący firmę Serwis Wózków Widłowych „REMGUL” Leszek Gul, ul. Wólka 2, 37-415 Zaleszany.
+
+W sprawach danych osobowych zadzwoń pod numer 789 067 862 albo napisz na adres leszekgul@gmail.com.
+
+## Jakie dane przetwarzamy i po co
+
+| Sytuacja | Dane | Cel i podstawa prawna |
+| Dzwonisz lub piszesz | Imię, nazwa firmy, telefon, e-mail, treść rozmowy lub wiadomości, przesłane zdjęcia | Odpowiedź i przygotowanie wyceny: działania przed zawarciem umowy albo nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. b i f RODO) |
+| Zlecasz naprawę, przegląd, wynajem lub zakup | Dane do umowy, dojazdu i faktury | Wykonanie umowy (art. 6 ust. 1 lit. b RODO) |
+| Wystawiamy fakturę | Dane z faktury | Obowiązki podatkowe i rachunkowe (art. 6 ust. 1 lit. c RODO) |
+| Pojawia się reklamacja lub spór | Dane dotyczące zlecenia | Ustalenie i obrona roszczeń (art. 6 ust. 1 lit. f RODO) |
+| Przeglądasz stronę | Adres IP, czas wejścia, adres podstrony, rodzaj przeglądarki | Działanie i bezpieczeństwo strony (art. 6 ust. 1 lit. f RODO) |
+
+Podanie danych jest dobrowolne. Bez numeru telefonu lub adresu e-mail nie odpowiemy na pytanie, a bez danych do faktury nie rozliczymy zlecenia.
+
+## Jak długo je przechowujemy
+
+- Pytania i korespondencję: do zakończenia sprawy, a potem do czasu, gdy mogą być potrzebne do obrony przed roszczeniami.
+- Dane związane ze zleceniem: przez czas jego wykonania i do przedawnienia roszczeń.
+- Faktury i dokumenty księgowe: przez okres wymagany przepisami podatkowymi i rachunkowymi.
+- Zapisy serwera: przez okres ustalony przez firmę hostingową.
+
+## Komu je przekazujemy
+
+Nie sprzedajemy danych. Dostęp do nich mogą mieć tylko podmioty, które pomagają nam prowadzić firmę i tę stronę: firma hostingowa, dostawca poczty, biuro rachunkowe i osoby obsługujące stronę. Dane otrzymają też urzędy, jeśli wymaga tego prawo.
+
+Nasze skrzynki e-mail działają w usłudze Gmail firmy Google. Google może przetwarzać dane także poza Europejskim Obszarem Gospodarczym. Stosuje przy tym zabezpieczenia przewidziane w RODO, w tym decyzję Komisji Europejskiej o ochronie danych między UE a USA i standardowe klauzule umowne.
+
+## Pliki cookies
+
+Pliki cookies to małe pliki, które strona może zapisać w przeglądarce. Zwykłe przeglądanie remgul.pl ich nie wymaga. Nie używamy cookies statystycznych, reklamowych ani społecznościowych, dlatego nie pokazujemy okna z prośbą o zgodę.
+
+Techniczne pliki cookies pojawiają się tylko u osób, które logują się do panelu administracyjnego. Służą do utrzymania logowania.
+
+Jeżeli kiedyś dodamy narzędzie, które wymaga zgody, na przykład statystyki odwiedzin, najpierw o nią zapytamy i zmienimy ten opis. Pliki cookies możesz też w każdej chwili usunąć albo zablokować w ustawieniach przeglądarki.
+
+## Linki do innych stron
+
+Na stronie są odnośniki do Facebooka, Map Google i OpenStreetMap. Dopóki w nie nie klikniesz, te serwisy nie dostają od nas żadnych danych. Po kliknięciu obowiązują ich własne zasady prywatności.
+
+Jeśli piszesz do nas przez profil na Facebooku, Twoje dane przetwarza również Meta, właściciel tego serwisu.
+
+## Twoje prawa
+
+Możesz poprosić nas o:
+
+- dostęp do swoich danych i ich kopię,
+- poprawienie danych,
+- usunięcie danych, jeśli nie musimy ich dalej przechowywać,
+- ograniczenie przetwarzania,
+- przeniesienie danych, które podajesz do umowy.
+
+Możesz też sprzeciwić się przetwarzaniu opartemu na naszym prawnie uzasadnionym interesie. Wystarczy telefon albo e-mail.
+
+Masz prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa.
+
+Nie podejmujemy decyzji automatycznie i nie profilujemy odwiedzających.
+
+## Zmiany
+
+Ten opis obowiązuje od 31 grudnia 2026 r. Gdy zmieni się sposób działania strony albo przepisy, zaktualizujemy go w tym miejscu.

@@ -94,3 +94,13 @@ th,td{padding-right:.9rem}
 .dol .w>.dol-f{grid-column:1/-1}
 .dol a{overflow-wrap:anywhere}
 }
+
+/* Zdjęcia rodzajów wózków */
+.fot{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#fff}
+.tyt .z-fot{grid-template-columns:1fr minmax(0,31rem)}
+.spis .fot{flex:none;width:11rem;outline:1px solid #d5dfe7;outline-offset:-1px}
+.wyk{display:flex;flex-wrap:wrap;gap:.35rem 2.2rem;justify-content:space-between}
+.wyk p{margin:0}
+.kont dl+p{margin-top:1.4rem}
+@media(max-width:1000px){.tyt .z-fot{grid-template-columns:1fr minmax(0,20rem)}.spis .fot{width:8rem}}
+@media(max-width:760px){.tyt .z-fot{grid-template-columns:1fr}.spis .fot{width:7rem}}

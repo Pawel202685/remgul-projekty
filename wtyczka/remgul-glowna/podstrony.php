@@ -50,6 +50,7 @@ function remgul_pd_podstaw( $h ) {
 		'{{IMG}}' => esc_url( REMGUL_GL_URL . 'img/' ),
 		'{{TEL}}' => esc_attr( remgul_tel_href() ),
 		'{{NR}}'  => esc_html( remgul_dane( 'tel' ) ),
+		'{{ROK}}' => esc_html( wp_date( 'Y' ) ),
 	) );
 	return preg_replace_callback( '~\{\{L:([a-z-]+)\}\}~', function ( $m ) {
 		return esc_url( remgul_pd_url( $m[1] ) );

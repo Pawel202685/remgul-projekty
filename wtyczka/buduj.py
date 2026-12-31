@@ -6,7 +6,7 @@ D = json.loads((T/'dane.json').read_text(encoding='utf8'))
 SLUG = {'wozki-widlowe':'wozki-widlowe','wozek-elektryczny':'elektryczne','wozek-spalinowy':'spalinowe','wozek-terenowy':'terenowe','wozek-uzywany':'uzywane','wozek-reach-truck':'reach-truck','wozek-paletowy-elektryczny':'paletowe-elektryczne','wozek-paletowy-z-masztem':'paletowe-elektryczne-z-masztem','wozek-paletowy-reczny':'paletowe-reczne','wozek-boczny':'boczne-czterokierunkowe','podnosnik-teleskopowy':'podnosniki-teleskopowe','podest-ruchomy':'platformy-robocze',
  'malowanie':'malowanie-wozkow-widlowych','sprzedaz':'sprzedaz-wozkow-widlowych',
  'miasto-stalowa-wola':'serwis-wozkow-widlowych-stalowa-wola','miasto-tarnobrzeg':'serwis-wozkow-widlowych-tarnobrzeg','miasto-sandomierz':'serwis-wozkow-widlowych-sandomierz','miasto-krasnik':'serwis-wozkow-widlowych-krasnik','miasto-lublin':'serwis-wozkow-widlowych-lublin','miasto-rzeszow':'serwis-wozkow-widlowych-rzeszow',
- 'miasto-ostrowiec':'serwis-wozkow-widlowych-ostrowiec-swietokrzyski','miasto-kielce':'serwis-wozkow-widlowych-kielce',
+ 'polityka-prywatnosci':'polityka-prywatnosci','miasto-ostrowiec':'serwis-wozkow-widlowych-ostrowiec-swietokrzyski','miasto-kielce':'serwis-wozkow-widlowych-kielce',
  'poradnik-kody-bledow':'kody-bledow-wozka-widlowego','poradnik-opadajace-widly':'widly-same-opadaja-przyczyny','poradnik-wyciek':'wyciek-oleju-pod-wozkiem-widlowym','poradnik-lancuchy':'zuzycie-widel-i-lancuchow-wozka','poradnik-opony':'jakie-opony-do-wozka-widlowego','poradnik-udzwig':'diagram-udzwigu-wozka-widlowego','poradnik-zima':'wozek-widlowy-zima','poradnik-uzywany':'jak-kupic-uzywany-wozek-widlowy','poradnik-wybor':'wozek-widlowy-elektryczny-gaz-czy-diesel','poradnik-wynajem':'wynajem-leasing-czy-zakup-wozka'}
 for k, s in SLUG.items():
     d = D['strony'][k]
@@ -34,7 +34,9 @@ s = (ST/'styl.css').read_text(encoding='utf8')
 (W/'glowna.css').write_text(s[s.index('/* Lista usług na stronie głównej */'):] + '\n' + GL, encoding='utf8')
 shutil.copy(ST/'podstrony.css', W/'podstrony.css')
 shutil.rmtree(W/'img', ignore_errors=True); (W/'img').mkdir()
-for f in sorted({*im, 'logo-pelne.svg', 'melex.svg', 'melex-granat.svg'}): shutil.copy(ST/'img'/f, W/'img'/f)
+zd = {x for d in D['strony'].values() if d['zdjecie'] for x in (d['zdjecie']+'.jpg', d['zdjecie']+'-480.jpg')}
+ik = {'ikona-48.png','ikona-96.png','ikona-180.png','ikona-192.png','ikona-512.png','favicon.ico','remgul-serwis-wozkow-widlowych-i-melexow.jpg','remgul-wozek-widlowy-i-melex.jpg'}
+for f in sorted({*im, *zd, *ik, 'logo-pelne.svg', 'melex.svg', 'melex-granat.svg'}): shutil.copy(ST/'img'/f, W/'img'/f)
 with zipfile.ZipFile(K/'remgul-glowna.zip', 'w', zipfile.ZIP_DEFLATED) as z:
     for f in sorted(W.rglob('*')):
         if f.is_file(): z.write(f, f.relative_to(K))
