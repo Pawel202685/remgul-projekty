@@ -51,7 +51,8 @@ main section.pol{display:grid;grid-template-columns:1fr 1fr;padding-block:0}
 
 /* Schemat na żółtym polu */
 .zolty .lid,.zolty .opis p{color:var(--granat)}
-.zolty.diag h2{font-size:clamp(2.8rem,6vw,5.25rem)}
+.zolty.diag h2{font-size:clamp(2.5rem,5vw,4.5rem);max-width:none}
+.zolty.diag .lid{max-width:44rem}
 .zolty .schemat .cz:hover .pl{fill:#c9edff}
 .zolty .schemat .cz.on .pl{fill:var(--nieb)}
 .zolty .schemat .cz.on .lancuch,.zolty .schemat .cz.on .waz{stroke:var(--nieb-t)}
