@@ -478,7 +478,7 @@ dzial: Eksploatacja i przeglądy
 usluga: przeglady-udt
 powiazane: poradnik-kontrola, poradnik-lancuchy, poradnik-uzywany
 ---
-Wózki jezdniowe podnośnikowe z mechanicznym napędem podnoszenia podlegają dozorowi technicznemu. Przed eksploatacją potrzebna jest decyzja UDT, a potem regularne konserwacje i badania. Dobre przygotowanie sprawia, że badanie przebiega sprawnie.
+Zanim wózek widłowy zacznie pracę, potrzebna jest decyzja UDT, a potem regularne konserwacje i badania. Dobre przygotowanie sprawia, że badanie przebiega sprawnie.
 
 ## Terminy badań i konserwacji
 

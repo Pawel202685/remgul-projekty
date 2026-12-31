@@ -101,6 +101,9 @@ add_action( 'template_redirect', function () {
 foreach ( array( 'wpseo_title' => 'title', 'wpseo_opengraph_title' => 'title', 'pre_get_document_title' => 'title', 'wpseo_metadesc' => 'opis', 'wpseo_opengraph_desc' => 'opis' ) as $remgul_f => $remgul_p ) {
 	add_filter( $remgul_f, function ( $x ) use ( $remgul_p ) {
 		$s = did_action( 'wp' ) ? remgul_pd_strona() : array();
+		if ( ! $s && 'title' === $remgul_p && did_action( 'wp' ) && remgul_pd_dziala() && is_front_page() ) {
+			return 'Serwis wózków widłowych REMGUL Leszek Gul, naprawa i części'; // miasta mają własne podstrony, więc tytuł strony głównej ich nie powtarza
+		}
 		return $s ? $s[ $remgul_p ] : $x;
 	}, 20 );
 }

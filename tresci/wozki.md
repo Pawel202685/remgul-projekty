@@ -1,9 +1,9 @@
 === wozki-widlowe
 typ: dzial
 nazwa: Wózki widłowe
-h1: Wózki widłowe: rodzaje, serwis i wynajem
+h1: Rodzaje wózków widłowych: który do jakiej pracy
 zajawka: Każdy rodzaj wózka widłowego psuje się inaczej. Wybierz swój i sprawdź, co serwisować, kiedy i jakie są typowe usterki.
-title: Wózki widłowe: rodzaje, usterki, serwis i wynajem | REMGul
+title: Rodzaje wózków widłowych: porównanie i usterki | REMGul
 opis: Wózki widłowe elektryczne, spalinowe, terenowe, reach truck i paletowe. Typowe usterki, przeglądy, serwis i wynajem: Stalowa Wola, Tarnobrzeg, Sandomierz.
 rysunek: wozki
 ---
@@ -216,9 +216,9 @@ Wózek podnosi ładunek na maszcie, tuż przed sobą. [Teleskop](podnosnik-teles
 === wozek-uzywany
 typ: wozek
 nazwa: Używane wózki widłowe
-h1: Używane wózki widłowe: serwis po zakupie i typowe usterki
+h1: Serwis używanych wózków widłowych po zakupie
 zajawka: Kupiłeś używany wózek albo masz starszą maszynę? Sprawdź, od czego zacząć i co zużywa się najszybciej.
-title: Używane wózki widłowe: serwis, usterki, przegląd | REMGul
+title: Serwis używanych wózków widłowych, przegląd | REMGul
 opis: Serwis używanych wózków widłowych: pierwszy przegląd po zakupie, typowe usterki starszych maszyn, UDT i części nowe lub używane.
 rysunek: w-uzywany
 powiazane: sprzedaz, przeglady-udt, serwis-mechaniczny, regeneracja-akumulatorow

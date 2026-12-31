@@ -1,9 +1,9 @@
 === uslugi
 typ: dzial
 nazwa: Usługi
-h1: Serwis i naprawa wózków widłowych
+h1: Naprawa wózków widłowych: zakres usług
 zajawka: Naprawy na miejscu i w serwisie, konserwacja i regeneracja. Pracujemy przy wózkach wszystkich marek.
-title: Serwis i naprawa wózków widłowych wszystkich marek | REMGul
+title: Naprawa wózków widłowych: pełny zakres usług | REMGul
 opis: Elektronika, elektryka, mechanika, hydraulika, akumulatory, gaz, opony, UDT i malowanie. Serwis wózków widłowych: Stalowa Wola, Tarnobrzeg, Sandomierz.
 rysunek: mechanika
 ---
@@ -112,7 +112,7 @@ typ: usluga
 nazwa: Wynajem
 h1: Wynajem wózków widłowych i leasing
 zajawka: Na czas naprawy, na sezon albo na dłużej.
-title: Wynajem wózków widłowych, Stalowa Wola i okolice | REMGul
+title: Wynajem wózków widłowych i leasing | REMGul
 opis: Wynajem wózków widłowych i paletowych oraz leasing wózków elektrycznych. Stalowa Wola, Tarnobrzeg, Sandomierz. Jak dobrać wózek do pracy.
 rysunek: paletowy
 powiazane: sprzedaz, uslugi, przeglady-udt, regeneracja-akumulatorow
@@ -168,7 +168,7 @@ typ: usluga
 nazwa: Sprzedaż
 h1: Sprzedaż używanych wózków widłowych, baterii i części
 zajawka: Używane wózki widłowe, baterie trakcyjne oraz części nowe i używane.
-title: Używane wózki widłowe, baterie i części, sprzedaż | REMGul
+title: Sprzedaż wózków widłowych, baterii i części | REMGul
 opis: Sprzedaż używanych wózków widłowych, baterii trakcyjnych i części: łańcuchy, rolki, sterowniki, filtry. Stalowa Wola, Tarnobrzeg, Sandomierz.
 rysunek: paletowy
 powiazane: wynajem, regeneracja-akumulatorow, malowanie, przeglady-udt
@@ -235,9 +235,9 @@ rysunek:
 === kontakt
 typ: kontakt
 nazwa: Kontakt
-h1: Kontakt z serwisem wózków widłowych REMGul
+h1: Kontakt i dojazd do serwisu REMGul
 zajawka: Najszybciej przez telefon. Zdjęcie usterki lub tabliczki znamionowej możesz wysłać e-mailem.
-title: Kontakt | REMGul, serwis wózków widłowych Zaleszany
+title: Kontakt i dojazd: Zaleszany, ul. Wólka 2 | REMGul
 opis: Serwis wózków widłowych REMGul: ul. Wólka 2, 37-415 Zaleszany. Tel. 789 067 862. Dojazd: Stalowa Wola, Tarnobrzeg, Sandomierz.
 rysunek:
 ---
