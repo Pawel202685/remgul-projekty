@@ -261,3 +261,91 @@ Badanie wykonuje inspektor Urzędu Dozoru Technicznego. My sprawdzamy stan wózk
 
 ? Jak umówić przegląd kilku wózków?
 Prześlij listę: marka, model, rok, motogodziny i znane usterki. Na tej podstawie ustalimy czas i części.
+
+=== miasto-ostrowiec
+typ: miasto
+nazwa: Ostrowiec Świętokrzyski
+h1: Serwis wózków widłowych Ostrowiec Świętokrzyski
+zajawka: Naprawa wózków widłowych, które pracują przy stali, cieple i ciężkich ładunkach. Dojazd po uzgodnieniu.
+title: Serwis wózków widłowych Ostrowiec Świętokrzyski | REMGul
+opis: Naprawa wózków widłowych w Ostrowcu Świętokrzyskim: maszt, siłowniki, silnik i osprzęt. Dojazd po uzgodnieniu. Tel. 789 067 862.
+rysunek: w-spalinowy
+powiazane: serwis-hydrauliki, wozek-spalinowy, serwis-mechaniczny, malowanie
+poradniki: poradnik-opadajace-widly, poradnik-udzwig, poradnik-wynajem
+---
+Ostrowiec Świętokrzyski kojarzy się z hutą i obróbką stali. Wózek widłowy w takim otoczeniu przewozi krótkie, bardzo ciężkie ładunki, często w pobliżu gorących elementów. To jedne z trudniejszych warunków dla masztu, uszczelnień i opon.
+
+## Co niszczy wózek przy pracy ze stalą
+
+| Czynnik | Co cierpi najbardziej |
+| Wysoka temperatura | Przewody hydrauliczne, uszczelnienia, wiązki |
+| Ciężki ładunek na końcach wideł | Łańcuchy, rolki masztu, przednia oś |
+| Zgorzelina i pył | Tłoczyska, chłodnica, filtr powietrza |
+| Uderzenia o stojaki | Widły, karetka, osłony świateł |
+
+Jeżeli wózek regularnie pracuje przy cieple, filtry, przewody i olej trzeba kontrolować częściej, niż przewiduje to standardowy plan. Szczegóły zawsze dobieraj do instrukcji maszyny.
+
+## Zanim obwinisz operatora
+
+Gdy wózek przestaje podnosić ładunek, z którym wcześniej sobie radził, przyczyna często leży w pompie, zaworze lub siłowniku. Sprawdź też, czy ładunek nie jest dłuższy niż dawniej, bo wtedy realny udźwig spada. Wyjaśniamy to w poradniku [o diagramie udźwigu](poradnik-udzwig), a naprawy opisujemy na stronie [Hydraulika](serwis-hydrauliki).
+
+!! Nie dokładaj ludzi ani ciężarów z tyłu wózka jako dodatkowej przeciwwagi. Grozi to pęknięciem masztu i wypadkiem.
+
+## Osprzęt: chwytaki, trzpienie i obrotnice
+
+Do kręgów, prętów i odlewów używa się osprzętu, który ma własne przewody, siłowniki i luzy. Przy zgłoszeniu podaj jego typ i numer z tabliczki, nie tylko dane wózka. Po zmianie osprzętu trzeba sprawdzić dopuszczalny udźwig.
+
+## Umawianie naprawy
+
+Termin i koszt dojazdu do Ostrowca Świętokrzyskiego ustalamy przed przyjazdem. Wyślij zdjęcie usterki, a przy wycieku także zdjęcie miejsca, w którym zbiera się olej. Gdy siłownik da się bezpiecznie wymontować przez uprawnioną osobę, można też dostarczyć sam podzespół.
+
+## Częste pytania
+
+? Czy naprawiacie duże wózki z silnikiem Diesla?
+Tak, obsługujemy wózki elektryczne, gazowe i diesla. Podaj udźwig i masę maszyny, żebyśmy dobrali miejsce i sposób naprawy.
+
+? Czy odnowicie porysowany i skorodowany wózek?
+Tak. Zakres opisujemy na stronie [Malowanie i renowacja](malowanie).
+
+=== miasto-kielce
+typ: miasto
+nazwa: Kielce
+h1: Serwis wózków widłowych Kielce
+zajawka: Dla składów materiałów budowlanych, producentów i firm obsługujących wydarzenia. Dojazd do Kielc po uzgodnieniu.
+title: Serwis wózków widłowych Kielce, naprawa po uzgodnieniu | REMGul
+opis: Wózki widłowe w Kielcach: naprawa po pracy w pyle i na placu, filtry, chłodzenie, napęd, opony i wynajem. Tel. 789 067 862.
+rysunek: w-terenowy
+powiazane: wozek-terenowy, wymiana-kol, wynajem, serwis-elektryka
+poradniki: poradnik-opony, poradnik-kontrola, poradnik-wynajem
+---
+Kielce i okolice to kruszywa, cement, prefabrykaty i materiały budowlane, a w samym mieście także duże targi. W pierwszym przypadku wózek widłowy walczy z pyłem i nierównym placem. W drugim liczy się to, żeby był sprawny dokładnie w dniu montażu.
+
+## Pył mineralny: cichy przeciwnik
+
+Drobny pył działa jak papier ścierny i zatyka wszystko, przez co przepływa powietrze. Najpierw widać spadek mocy, potem przegrzewanie, a na końcu awarię. W takim miejscu pracy pilnuj:
+
+1. filtra powietrza, którego nie wolno przedmuchiwać od brudnej strony w stronę silnika,
+2. chłodnicy, czyszczonej delikatnie, zgodnie z kierunkiem żeber,
+3. prowadnic masztu, bo smar zmieszany z pyłem ściera rolki,
+4. styków i wentylatorów w wózku elektrycznym,
+5. uszczelnień tłoczysk.
+
+## Praca na placu składowym
+
+Krawężniki, studzienki i rampy obciążają opony oraz zwrotnice. Jeżeli wózek codziennie jeździ po żwirze, zwykły model halowy szybko się zużyje. Porównaj go z [wózkiem terenowym](wozek-terenowy), a przy wymianie ogumienia zajrzyj do poradnika [o oponach](poradnik-opony).
+
+## Montaż stoisk i krótkie zlecenia
+
+Przy targach, przeprowadzkach maszyn i sezonowych dostawach wózek jest potrzebny na kilka dni. Zapytaj z wyprzedzeniem o [wynajem](wynajem) i przygotuj trzy informacje: masę najcięższego elementu, wysokość podnoszenia oraz godziny wjazdu na teren obiektu. Sprawdź także, czy obiekt dopuszcza w hali wózki spalinowe.
+
+## Jak działamy w Kielcach
+
+Kielce są poza naszym najbliższym rejonem, dlatego zaczynamy od rozmowy i zdjęć. Jeśli usterkę da się rozpoznać na odległość, przyjeżdżamy z częściami. Koszt i termin dojazdu poznasz przed decyzją. Przy drobnym problemie powiemy, co może bezpiecznie sprawdzić operator, korzystając z [listy codziennej kontroli](poradnik-kontrola).
+
+## Częste pytania
+
+? Jak często czyścić filtr powietrza w zapylonym miejscu?
+Zgodnie z instrukcją i wskaźnikiem zabrudzenia, a przy dużym zapyleniu sprawdzaj go nawet codziennie.
+
+? Czy opłaca się wzywać serwis z Zaleszan do Kielc?
+Przy planowanej naprawie lub kilku wózkach często tak. Przy drobnej usterce powiemy szczerze, jeśli dojazd się nie opłaca.

@@ -199,6 +199,9 @@ add_action( 'admin_post_remgul_podstrony', function () {
 	if ( 'przygotuj' === $co || 'wlaczony' === $co ) {
 		remgul_pd_przygotuj();
 	}
+	if ( 'przygotuj' === $co && 'wlaczony' === remgul_pd_tryb() ) { // podstrony już działają: nowe od razu publikuje
+		$co = 'wlaczony';
+	}
 	if ( 'wlaczony' === $co ) {
 		remgul_pd_status( 'publish' );
 		update_option( 'remgul_podstrony_tryb', 'wlaczony' );
@@ -223,6 +226,6 @@ function remgul_pd_panel() {
 	};
 	echo '<hr><h2>Rozbudowane podstrony, menu i stopka</h2><p><strong>Teraz odwiedzający widzą: ' . ( $wl ? 'nowe podstrony' : 'poprzednie podstrony' ) . '.</strong></p>';
 	echo '<p>Treść nowych podstron jest we wtyczce. Poprzednia treść została w Stronach i we Wpisach. Po cofnięciu nowe strony wracają do szkiców.</p>';
-	echo $braki ? '<p id="rg-braki">Do utworzenia: ' . count( $braki ) . '.</p>' . $guzik( 'przygotuj', 'Przygotuj szkice do podglądu', '' ) : '<p><a class="button" href="' . esc_url( home_url( '/?nowa-glowna=1' ) ) . '">Zobacz podgląd</a></p>'; // phpcs:ignore
+	echo $braki ? '<p id="rg-braki">Do utworzenia: ' . count( $braki ) . '.</p>' . $guzik( 'przygotuj', $wl ? 'Dodaj brakujące strony' : 'Przygotuj szkice do podglądu', '' ) : '<p><a class="button" href="' . esc_url( home_url( '/?nowa-glowna=1' ) ) . '">Zobacz podgląd</a></p>'; // phpcs:ignore
 	echo $wl ? $guzik( 'podglad', 'Przywróć poprzednie podstrony', '' ) : $guzik( 'wlaczony', 'Włącz nowe podstrony dla wszystkich', 'button-primary' ); // phpcs:ignore
 }
