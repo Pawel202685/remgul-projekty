@@ -93,5 +93,7 @@ add_action( 'wp_head', function () {
 	$k = (string) get_option( 'remgul_google_kod', '' );
 	if ( $k ) {
 		echo '<meta name="google-site-verification" content="' . esc_attr( $k ) . '">' . "\n";
+		// kod właściciela ze starej strony zostaje, żeby nie stracił dostępu; wtyczka z wyglądem pomija go, gdy widzi inny kod
+		echo '<meta name="google-site-verification" content="8IZDIsOXVEup_3N3ic9IqXGruOaI4SkZJ1ylwhoY6U4">' . "\n";
 	}
 }, 1 );
