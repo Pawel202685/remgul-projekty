@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: REMGul – nowa strona główna
- * Description: Nowa strona główna i pełne logo z grudnia 2026. Wyłączenie tej wtyczki od razu przywraca poprzednią stronę główną i poprzednie logo. Działa razem z wtyczką „REMGul – wygląd strony”.
- * Version: 1.1.0
+ * Plugin Name: REMGul – nowa strona główna i podstrony
+ * Description: Nowa strona główna, rozbudowane podstrony i pełne logo z grudnia 2026. Wyłączenie tej wtyczki od razu przywraca poprzednie strony i poprzednie logo. Działa razem z wtyczką „REMGul – wygląd strony”.
+ * Version: 2.0.0
  * Requires PHP: 7.2
  * Text Domain: remgul
  */
@@ -10,6 +10,7 @@ defined( 'ABSPATH' ) || exit;
 
 define( 'REMGUL_GL_DIR', plugin_dir_path( __FILE__ ) );
 define( 'REMGUL_GL_URL', plugin_dir_url( __FILE__ ) );
+require REMGUL_GL_DIR . 'podstrony.php';
 
 /** Tryb: podglad (widzi administrator pod adresem /?nowa-glowna=1) albo wlaczony (widzą wszyscy). */
 function remgul_gl_tryb() {
@@ -26,15 +27,8 @@ function remgul_gl_nasza() {
 
 /** Treść z podstawionym telefonem, adresami podstron i zdjęć. */
 function remgul_gl_tresc() {
-	$h = (string) file_get_contents( REMGUL_GL_DIR . 'tresc.html' );
-	$h = strtr( $h, array(
-		'{{IMG}}' => esc_url( REMGUL_GL_URL . 'img/' ),
-		'{{TEL}}' => esc_attr( remgul_tel_href() ),
-		'{{NR}}'  => esc_html( remgul_dane( 'tel' ) ),
-	) );
-	return preg_replace_callback( '~\{\{L:([a-z-]+)\}\}~', function ( $m ) {
-		return esc_url( remgul_url( $m[1] ) );
-	}, $h );
+	// tresc-1.html: wersja bez odnośników do nowych podstron, dopóki nie są włączone
+	return remgul_pd_podstaw( (string) file_get_contents( REMGUL_GL_DIR . ( remgul_pd_dziala() ? 'tresc.html' : 'tresc-1.html' ) ) );
 }
 
 add_filter( 'template_include', function ( $t ) {
@@ -46,7 +40,7 @@ add_filter( 'template_include', function ( $t ) {
 }, 10000 );
 
 add_action( 'template_redirect', function () {
-	if ( remgul_gl_nasza() && remgul_gl_probny() ) {
+	if ( remgul_gl_probny() ) {
 		if ( ! defined( 'DONOTCACHEPAGE' ) ) {
 			define( 'DONOTCACHEPAGE', true );
 		}
@@ -106,9 +100,16 @@ function remgul_gl_cache() {
 	wp_cache_flush();
 }
 register_activation_hook( __FILE__, function () {
+	update_option( 'remgul_podstrony_tryb', 'podglad' );
 	update_option( 'remgul_glowna_tryb', 'podglad' ); // włączenie wtyczki niczego jeszcze nie zmienia dla odwiedzających
 } );
-register_deactivation_hook( __FILE__, 'remgul_gl_cache' );
+register_deactivation_hook( __FILE__, function () {
+	update_option( 'remgul_podstrony_tryb', 'podglad' );
+	if ( function_exists( 'remgul_mapa_id' ) ) {
+		remgul_pd_status( 'draft' );
+	}
+	remgul_gl_cache();
+} );
 
 add_action( 'admin_menu', function () {
 	add_options_page( 'Nowa strona główna', 'Nowa strona główna', 'manage_options', 'remgul-glowna', 'remgul_gl_panel' );
@@ -138,5 +139,7 @@ function remgul_gl_panel() {
 	echo '<form method="post" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '"><input type="hidden" name="action" value="remgul_glowna"><input type="hidden" name="tryb" value="' . ( $wl ? 'podglad' : 'wlaczony' ) . '">';
 	wp_nonce_field( 'remgul_glowna' );
 	submit_button( $wl ? 'Przywróć poprzednią stronę główną' : 'Włącz nową stronę główną dla wszystkich' );
-	echo '</form></div>';
+	echo '</form>';
+	remgul_pd_panel();
+	echo '</div>';
 }

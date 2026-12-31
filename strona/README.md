@@ -1,6 +1,6 @@
-# remgul.pl – nowa strona główna (do akceptacji)
+# remgul.pl – podgląd nowej strony
 
-- `index.html` – nowa wersja strony głównej. Odnośniki do podstron są wyłączone, działa telefon, e-mail i schemat wózka.
-- `obecna/index.html` – strona główna, która jest teraz na remgul.pl (stan z 31 grudnia 2026).
+- `index.html` – strona główna, `*.html` – podstrony (usługi, rodzaje wózków, poradniki, miasta).
+- `obecna/index.html` – poprzednia strona główna (stan z 31 grudnia 2026).
 
-Po akceptacji treść trafia na WordPressa i wtedy dochodzą odnośniki.
+Podstrony buduje `python3 tresci/buduj.py` z plików `tresci/*.md`, sprawdza `node tresci/sprawdz.js`. Nie poprawiaj ich ręcznie.
