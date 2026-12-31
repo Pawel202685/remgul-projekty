@@ -1,0 +1,156 @@
+/* Strona główna: układ sekcji. Podstawy, schemat i mapa są w styl.css. */
+main section{padding-block:clamp(3.25rem,6vw,5.5rem)}
+h2{font-size:clamp(2.1rem,3.7vw,3rem);line-height:1.08}
+.proza>*+*{margin-top:1.1rem}
+.proza>p{max-width:62ch}
+.wiod{font-size:1.25rem;line-height:1.55}
+.nagl{display:grid;grid-template-columns:1fr 1fr;gap:1rem 4rem;align-items:end;margin-bottom:2.5rem}
+.nagl p{font-size:1.15rem;color:var(--cichy)}
+.ciemny .nagl p{color:var(--jasny)}
+.uklad{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.uklad.odwr{grid-template-columns:1fr 1.1fr}
+.uklad>*{min-width:0}
+.uklad>div>img:not(.melex-r){width:100%;aspect-ratio:4/3;object-fit:cover;object-position:62% 50%;border-radius:6px}
+
+/* Pierwszy ekran: zdjęcie ścięte pod kątem taśmy ostrzegawczej */
+.hero-f{position:relative}
+.hero-f .w{display:block;position:relative;padding-block:clamp(3.5rem,7vw,6.5rem)}
+.hero-f .w>div{max-width:36rem}
+.hero-f h1{font-size:clamp(2.8rem,5.6vw,4.7rem)}
+.hero-f p{margin:1.4rem 0 0}
+.hero-f .gwar{font-size:1.0625rem;margin:.8rem 0 2rem}
+.hero-foto{position:absolute;inset:0 0 0 48%;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%)}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.fakty{border-bottom:1px solid var(--linia)}
+.fakty ul{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;padding:0}
+.fakty li{padding:1.5rem 1.25rem;border-left:1px solid var(--linia);color:var(--cichy);line-height:1.45}
+.fakty li:first-child{border:0;padding-left:0}
+.fakty strong{display:block;color:var(--granat);font:700 1.4rem/1.2 var(--tyt);margin-bottom:.2rem}
+
+.intro h2,.sam{margin-bottom:2rem}
+.intro .uklad{align-items:start}
+.podpis{margin-top:1rem;padding-left:1rem;border-left:4px solid var(--zolty);font-weight:500}
+
+/* Usługi */
+.karty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.karty article{--tlo:#fff;background:#fff;border:1px solid var(--linia);border-radius:6px;padding:1.5rem;color:var(--granat)}
+@media(min-width:761px){.karty article{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;align-content:start}.karty h3{align-self:start}}
+.karty .rysu{width:6.5rem;margin-bottom:.9rem}
+.karty p{color:var(--cichy);margin:.45rem 0 .9rem;line-height:1.5;font-size:1rem}
+.karty summary{display:none}
+.karty ul{list-style:none;padding:.9rem 0 0;border-top:1px solid var(--linia);font-size:1rem;line-height:1.4}
+.karty li+li{margin-top:.5rem}
+.pelny{margin-top:3rem}
+.niewiem{margin-top:1.25rem;background:var(--granat);color:#fff;border-radius:6px;padding:1.4rem 1.75rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center;font-size:1.15rem}
+.niewiem strong{font:700 1.6rem/1.2 var(--tyt);display:block}
+.najpierw{display:flex;gap:1.5rem 4rem;justify-content:space-between;align-items:center;border-top:1px solid #ffffff33;padding-top:2rem}
+.najpierw p{max-width:62ch;margin-top:.5rem}
+.najpierw .btn{flex:none}
+.sprzedaz>div{border:1px solid var(--linia);border-top:4px solid var(--zolty);border-radius:0 0 6px 6px;padding:1.4rem}
+.sprzedaz p{color:var(--cichy);margin-top:.5rem}
+.czesci-u{margin-top:3.5rem}
+.ptaszki{list-style:none;padding:0;margin-top:1.1rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem 1.25rem}
+.ptaszki li{position:relative;padding-left:1.6rem;line-height:1.4;font-weight:500}
+.ptaszki li::before{content:"";position:absolute;left:.15rem;top:.3em;width:.42rem;height:.75rem;border:solid var(--nieb-t);border-width:0 3px 3px 0;transform:rotate(45deg)}
+
+/* Kroki */
+.kroki{list-style:none;padding:0;counter-reset:k;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;margin-bottom:2.5rem}
+.kroki li{counter-increment:k;border-top:4px solid var(--zolty);padding-top:1.1rem}
+.kroki li::before{content:counter(k);font:700 2.6rem/1 var(--tyt);color:var(--zolty)}
+.kroki h3{margin:.4rem 0 .5rem}
+.ramka{background:var(--papier);border-left:4px solid var(--zolty);padding:1.2rem 1.4rem}
+.ramka p{margin-top:.4rem}
+
+/* Sterowniki */
+.szary .rysu{--tlo:var(--papier)}.szary .karty .rysu{--tlo:#fff}
+.rys-ster .rysu{stroke-width:4.5px;max-width:26rem;margin-inline:auto}
+.rys-ster .g{stroke-width:9px}
+.marki-pas{list-style:none;padding:1.2rem 0;margin:2.5rem 0;border-block:2px solid var(--granat);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1.8rem;font:700 1.9rem/1.2 var(--tyt);color:var(--granat)}
+.trzy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
+.trzy ul{padding-left:1.2rem;margin-top:.7rem}
+.trzy li+li{margin-top:.35rem}
+
+/* Melexy, części */
+.melexy{overflow:hidden}
+.melex-r{width:100%;max-width:30rem;margin-inline:auto}
+.objawy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem 2rem;margin-top:3rem}
+.objawy div{border-top:2px solid var(--granat);padding-top:.9rem}
+dt{font:700 1.4rem/1.2 var(--tyt);color:var(--granat)}
+.objawy dd{color:var(--cichy);margin-top:.25rem}
+.czesci div{display:grid;grid-template-columns:10.5rem 1fr;gap:1rem;align-items:baseline;padding:.7rem 0;border-bottom:1px solid var(--linia)}
+.czesci div:first-child{border-top:1px solid var(--linia)}
+.dwie{padding-left:1.2rem;display:grid;grid-template-columns:1fr 1fr;gap:.35rem 2rem}
+.proza>h3+*{margin-top:.6rem}
+.proza>.btn{margin-top:1.75rem}
+.ciemny li::marker{color:var(--zolty)}
+
+/* Teren */
+.miasta{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.miasta li{border-top:4px solid var(--zolty);padding-top:.7rem}
+.miasta strong{display:block;font:700 1.5rem/1.2 var(--tyt)}
+.miasta span{color:var(--cichy)}
+.hasla{font-size:1rem;color:var(--cichy)}
+
+/* Pytania */
+.pyt{display:grid;grid-template-columns:1fr 2fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.pyt-l{position:sticky;top:7rem}
+.pyt-l p{margin:1rem 0 1.75rem;color:var(--cichy);font-size:1.15rem}
+.pyt-p details{border-bottom:1px solid var(--linia)}
+.pyt-p details:first-child{border-top:1px solid var(--linia)}
+.pyt-p summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;align-items:center;padding:1.15rem 0}
+.pyt-p summary::-webkit-details-marker{display:none}
+.pyt-p summary::after{content:"";flex:none;width:.7rem;height:.7rem;margin-right:.3rem;border:solid var(--nieb-t);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .2s}
+.pyt-p details[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.pyt-p summary:hover h3{color:var(--nieb-t)}
+.pyt-p details>div{padding-bottom:1.4rem;max-width:64ch}
+.pyt-p details>div>*+*{margin-top:.7rem}
+.pyt-p details ul{padding-left:1.2rem}
+
+@media(max-width:1000px){
+.karty,.ptaszki,.kroki{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fakty ul{grid-template-columns:1fr 1fr}
+.fakty li:nth-child(3){border-left:0;padding-left:0}
+.fakty li:nth-child(n+3){border-top:1px solid var(--linia)}
+.objawy{grid-template-columns:1fr 1fr}
+.pyt{grid-template-columns:1fr}
+.pyt-l{position:static}
+.gora nav{gap:0}
+}
+@media(min-width:761px) and (max-width:1000px){
+.hero-foto{left:52%}
+.hero-f .w>div{max-width:48%}
+.hero-f h1{font-size:2.8rem}
+}
+@media(max-width:760px){
+.wiod{font-size:1.125rem}
+.nagl,.uklad,.uklad.odwr,.trzy{grid-template-columns:1fr}
+.nagl{margin-bottom:1.75rem}
+.uklad>:has(>img),.uklad>.rys-ster{order:-1}
+.intro .uklad>:has(>img){order:0}
+.rys-ster .rysu{max-width:15rem;margin-left:0}
+.melex-r{max-width:17rem;margin-left:0}
+.hero-foto{position:relative;inset:auto;height:15rem;clip-path:polygon(0 0,100% 0,100% 100%,0 86%)}
+.hero-f .w{padding-block:1.75rem 2.5rem}
+.fakty li{padding:1rem .9rem;font-size:1rem}
+.fakty li:nth-child(odd){padding-left:0}
+.fakty strong{font-size:1.25rem}
+.karty{grid-template-columns:1fr;gap:.75rem}
+.karty article{display:grid;grid-template-columns:4.5rem 1fr;gap:0 1rem;padding:1.1rem}
+.karty .rysu{width:4.5rem;margin:0;grid-row:1/3}
+.karty p{margin:.3rem 0 0}
+.karty details{grid-column:2;margin-top:.5rem}
+.karty summary{display:list-item;cursor:pointer;color:var(--nieb-t);font-weight:600;padding:.35rem 0}
+.karty ul{border:0;padding:.3rem 0 0}
+.ptaszki{gap:.7rem 1rem;font-size:1rem}
+.kroki{grid-template-columns:1fr;gap:1.5rem}
+.kroki li{display:grid;grid-template-columns:2.75rem 1fr;padding-top:1rem}
+.kroki li::before{grid-row:1/3}
+.kroki h3{margin-top:.25rem}
+.najpierw{flex-direction:column;align-items:flex-start}
+.marki-pas{justify-content:flex-start;font-size:1.6rem;margin-block:2rem}
+.objawy{grid-template-columns:1fr;gap:1.1rem;margin-top:2rem}
+.czesci div{grid-template-columns:1fr;gap:.1rem}
+.dwie{grid-template-columns:1fr}
+.miasta{gap:.75rem}
+.miasta strong{font-size:1.25rem}
+}
