@@ -43,8 +43,10 @@ m = m.replace('src="img/', 'src="{{IMG}}')
 assert not re.search(r'href="(?!#|\{\{|https://www\.openstreetmap)', m)
 m += '<script>if(matchMedia("(max-width:760px)").matches)document.querySelectorAll(".wiersze details,.pyt-p details").forEach(function(d){d.open=false})</script>'
 (W/'tresc.html').write_text(m, encoding='utf8')
+GL, LOGO = (ST/'glowna.css').read_text(encoding='utf8').split('/* Logo */')
+(W/'logo.css').write_text('/* Logo na wszystkich stronach */' + LOGO, encoding='utf8')
 s = (ST/'styl.css').read_text(encoding='utf8')
-(W/'glowna.css').write_text(s[s.index('/* Lista usług na stronie głównej */'):] + '\n' + (ST/'glowna.css').read_text(encoding='utf8') + '''
+(W/'glowna.css').write_text(s[s.index('/* Lista usług na stronie głównej */'):] + '\n' + GL + '''
 /* Odnośniki do podstron */
 .wiersze h3 a{color:inherit;text-decoration:none}
 .wiersze h3 a:hover,.wiersze h3 a:focus-visible{text-decoration:underline;text-decoration-color:var(--zolty);text-decoration-thickness:.12em;text-underline-offset:.15em}
@@ -55,7 +57,7 @@ s = (ST/'styl.css').read_text(encoding='utf8')
 @media(max-width:760px){.btn+.wiecej{display:block;width:fit-content;margin-left:0}}
 ''', encoding='utf8')
 shutil.rmtree(W/'img', ignore_errors=True); (W/'img').mkdir()
-for f in im: shutil.copy(ST/'img'/f, W/'img'/f)
+for f in im + ['logo-pelne.svg']: shutil.copy(ST/'img'/f, W/'img'/f)
 with zipfile.ZipFile(K/'remgul-glowna.zip', 'w', zipfile.ZIP_DEFLATED) as z:
     for f in sorted(W.rglob('*')):
         if f.is_file(): z.write(f, f.relative_to(K))

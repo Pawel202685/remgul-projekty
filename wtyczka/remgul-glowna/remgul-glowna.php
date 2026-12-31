@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: REMGul – nowa strona główna
- * Description: Nowa strona główna z grudnia 2026. Wyłączenie tej wtyczki od razu przywraca poprzednią stronę główną. Działa razem z wtyczką „REMGul – wygląd strony”.
- * Version: 1.0.0
+ * Description: Nowa strona główna i pełne logo z grudnia 2026. Wyłączenie tej wtyczki od razu przywraca poprzednią stronę główną i poprzednie logo. Działa razem z wtyczką „REMGul – wygląd strony”.
+ * Version: 1.1.0
  * Requires PHP: 7.2
  * Text Domain: remgul
  */
@@ -66,6 +66,32 @@ add_action( 'wp_head', function () {
 		echo '<link rel="preload" as="image" href="' . esc_url( REMGUL_GL_URL . 'img/wozek-widlowy-w-magazynie.jpg' ) . '" fetchpriority="high">' . "\n";
 	}
 }, 2 );
+
+/* ---------- Pełne logo w nagłówku i stopce na wszystkich stronach nowego wyglądu ---------- */
+function remgul_gl_logo_nowe() {
+	return function_exists( 'remgul_nasza' ) && remgul_nasza() && ( 'wlaczony' === remgul_gl_tryb() || remgul_gl_probny() );
+}
+function remgul_gl_logo( $h ) {
+	$src = '<img src="' . esc_url( REMGUL_GL_URL . 'img/logo-pelne.svg' ) . '"';
+	$n   = preg_replace( array(
+		'~<img src="[^"]*/remgul-strona/assets/img/logo\.svg" width="160" height="40" alt="[^"]*">~',
+		'~<img src="[^"]*/remgul-strona/assets/img/logo\.svg" width="208" height="52" alt="[^"]*" loading="lazy">~',
+	), array(
+		$src . ' width="221" height="80" alt="REMGul, serwis i naprawa wózków widłowych, Melexów: strona główna">',
+		$src . ' width="331" height="120" alt="REMGul, serwis i naprawa wózków widłowych, Melexów" loading="lazy">',
+	), $h );
+	return null === $n ? $h : $n;
+}
+add_action( 'template_redirect', function () {
+	if ( remgul_gl_logo_nowe() ) {
+		ob_start( 'remgul_gl_logo' );
+	}
+}, 100 );
+add_action( 'wp_enqueue_scripts', function () {
+	if ( remgul_gl_logo_nowe() ) {
+		wp_enqueue_style( 'remgul-logo', REMGUL_GL_URL . 'logo.css', array( 'remgul' ), (string) filemtime( REMGUL_GL_DIR . 'logo.css' ) );
+	}
+}, 22 );
 
 /* Opis w wynikach Google, tylko dla nowej strony głównej. Opis zapisany w Yoast zostaje bez zmian. */
 function remgul_gl_opis( $d ) {

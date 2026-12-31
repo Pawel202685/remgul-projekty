@@ -205,3 +205,13 @@ dt{font:700 1.5rem/1.15 var(--tyt);color:var(--granat)}
 .miasta strong{font-size:1.25rem}
 .pyt-p summary h3{font-size:1.45rem}
 }
+@media(min-width:1001px) and (max-width:1200px){.hero-f .gwar{max-width:26rem}}
+
+/* Logo */
+html{scroll-padding-top:7rem}
+.gora .w{min-height:96px}
+.gora .znak{flex:none;line-height:0}
+.gora .znak img{height:80px}
+.dol img{height:auto;width:min(331px,100%)}
+@media(min-width:761px) and (max-width:1100px){.gora .w{gap:1rem}.gora nav{gap:1.1rem}}
+@media(max-width:760px){.gora .w{min-height:76px}.gora .znak img{height:64px}}
