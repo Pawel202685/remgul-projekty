@@ -104,3 +104,10 @@ th,td{padding-right:.9rem}
 .kont dl+p{margin-top:1.4rem}
 @media(max-width:1000px){.tyt .z-fot{grid-template-columns:1fr minmax(0,20rem)}.spis .fot{width:8rem}}
 @media(max-width:760px){.tyt .z-fot{grid-template-columns:1fr}.spis .fot{width:7rem}}
+/* Zgoda na statystyki. Pojawia się tylko, gdy działa Google Analytics. */
+.zgoda{position:fixed;z-index:1000;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:1rem 2.5rem;align-items:center;justify-content:center;padding:1.1rem 1.25rem;background:#fff;color:#001427;border-top:4px solid #ffd200;box-shadow:0 -8px 30px #0014272e}
+.zgoda[hidden]{display:none}.zgoda>div{max-width:44rem}.zgoda p{margin:0}.zgoda a{color:#001427;text-decoration:underline}
+.zg-p{display:flex;gap:.7rem}.zgoda button{font-family:inherit;font-size:1.05rem;font-weight:600;line-height:1.2;min-height:48px;padding:.6rem 1.3rem;border:2px solid #001427;border-radius:2px;background:#001427;color:#fff;cursor:pointer}
+.zgoda button:hover{background:#fff;color:#001427}.zgoda button:focus-visible,.zg-zmien:focus-visible{outline:3px solid #00aeff;outline-offset:2px}
+.zg-zmien{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+@media(max-width:760px){.zg-p{width:100%}.zgoda button{flex:1;padding:.6rem .5rem}}

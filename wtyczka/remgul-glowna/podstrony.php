@@ -46,6 +46,12 @@ function remgul_pd_url( $k ) {
 	return remgul_gl_probny() ? add_query_arg( 'nowa-glowna', '1', $u ) : $u;
 }
 function remgul_pd_podstaw( $h ) {
+	if ( function_exists( 'remgul_zg_dziala' ) && remgul_zg_dziala() ) {
+		if ( 'polityka-prywatnosci' === remgul_pd_klucz() ) {
+			$h = remgul_zg_polityka( $h );
+		}
+		$h = str_replace( '<!--zg-->', '<p><button type="button" class="zg-zmien">Ustawienia cookies</button></p>', $h );
+	}
 	$h = strtr( $h, array(
 		'{{IMG}}' => esc_url( REMGUL_GL_URL . 'img/' ),
 		'{{TEL}}' => esc_attr( remgul_tel_href() ),

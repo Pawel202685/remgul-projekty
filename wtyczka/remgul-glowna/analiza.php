@@ -44,6 +44,11 @@ function remgul_an_panel() {
 <p><a class="button" href="https://search.google.com/search-console/welcome" target="_blank" rel="noopener">Otwórz Google Search Console</a></p>
 <form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><input type="hidden" name="action" value="remgul_google"><?php wp_nonce_field( 'remgul_google' ); ?>
 <p><label for="rga-kod">Kod z Google</label><br><input type="text" id="rga-kod" name="kod" class="regular-text" value="<?php echo esc_attr( $kod ); ?>"> <button class="button">Zapisz kod</button></p></form>
+<h2>Google Analytics</h2>
+<?php if ( isset( $_GET['zly_ga'] ) ) : // phpcs:ignore ?><div class="notice notice-error inline"><p>To nie wygląda na identyfikator Analytics. Powinien zaczynać się od „G-”.</p></div><?php endif; ?>
+<p>Wklej identyfikator pomiaru, na przykład G-ABC1234567. Strona zapyta wtedy odwiedzających o zgodę i dopiero po niej włączy statystyki. Polityka prywatności zmieni się sama. Puste pole wyłącza Analytics.</p>
+<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><input type="hidden" name="action" value="remgul_ga"><?php wp_nonce_field( 'remgul_ga' ); ?>
+<p><label for="rga-ga">Identyfikator pomiaru</label><br><input type="text" id="rga-ga" name="ga" class="regular-text" value="<?php echo esc_attr( (string) get_option( 'remgul_ga_id', '' ) ); ?>"> <button class="button">Zapisz identyfikator</button></p></form>
 <p>Mapa strony do wklejenia w Search Console: <code><?php echo esc_html( home_url( '/sitemap_index.xml' ) ); ?></code></p>
 <style>#rga td,#rga th{vertical-align:top}#rga .oc{display:inline-block;min-width:2.4em;padding:3px 6px;text-align:center;font-weight:700;color:#fff;background:#1a7f37}#rga .oc.s{background:#9a6700}#rga .oc.z{background:#b32d2e}#rga td ul{margin:0;list-style:disc inside}#rga-sum{margin:12px 0}#rga td small{color:#50575e}</style>
 <script>

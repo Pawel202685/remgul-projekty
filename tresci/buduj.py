@@ -142,7 +142,7 @@ def stopka():
     +'</div><div><strong>Wózki widłowe</strong>'+li([a('wozki-widlowe','Wszystkie rodzaje')]+[a(k) for k in WOZ])
     +'</div><div><strong>Serwis</strong>'+li([a('uslugi','Zakres serwisu')]+[a(k) for k in USL])
     +'</div><div><strong>Serwis wózków widłowych</strong>'+li([a(k) for k in MIA])+'<strong class="dol-n">Na stronie</strong>'+li([a(k,t) for k,t in MENU[2:]])
-    +'</div></div><div class="wyk"><p>© {{ROK}} REMGUL Leszek Gul. Wszelkie prawa zastrzeżone.</p><p>'+a('polityka-prywatnosci','Polityka prywatności i pliki cookies')+'</p><p>Projekt i realizacja strony www: <a href="https://agencjareklamyihandlu.pl/">Agencja Reklamy i Handlu</a></p></div></footer>')
+    +'</div></div><div class="wyk"><p>© {{ROK}} REMGUL Leszek Gul. Wszelkie prawa zastrzeżone.</p><p>'+a('polityka-prywatnosci','Polityka prywatności i pliki cookies')+'</p><!--zg--><p>Projekt i realizacja strony www: <a href="https://agencjareklamyihandlu.pl/">Agencja Reklamy i Handlu</a></p></div></footer>')
 ZADZ='<section class="zadzwon"><div class="w"><div><h2>Zadzwoń i powiedz, co się dzieje</h2><p>'+OBSZAR+' Dalej dojeżdżamy po uzgodnieniu.</p></div><a class="nr" href="{{TEL}}">{{NR}}</a></div></section>'
 def statycznie(h):
     h=h.replace('{{IMG}}','img/').replace('{{TEL}}',TELH).replace('{{NR}}',NR).replace('{{ROK}}',str(datetime.date.today().year))
