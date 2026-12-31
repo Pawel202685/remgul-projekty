@@ -178,8 +178,9 @@ typ: usluga
 nazwa: Hydraulika
 h1: Serwis hydrauliki i pneumatyki wózków widłowych
 zajawka: Siłowniki podnoszenia i przechyłu, cylindry sterujące, pneumatyka, wycieki.
-title: Naprawa hydrauliki wózków widłowych, siłowniki | REMGul
+title: Serwis hydrauliki wózków widłowych, siłowniki | REMGul
 opis: Naprawa i regeneracja siłowników, usuwanie wycieków, wymiana oleju hydraulicznego w wózkach widłowych. Stalowa Wola, Tarnobrzeg, Sandomierz.
+fraza: serwis hydrauliki wózków widłowych
 rysunek: hydraulika
 powiazane: serwis-mechaniczny, serwis-elektronika, przeglady-udt, wymiana-kol
 poradniki: poradnik-opadajace-widly, poradnik-wyciek, poradnik-kontrola

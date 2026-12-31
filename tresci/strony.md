@@ -168,7 +168,7 @@ typ: usluga
 nazwa: Sprzedaż
 h1: Sprzedaż używanych wózków widłowych, baterii i części
 zajawka: Używane wózki widłowe, baterie trakcyjne oraz części nowe i używane.
-title: Sprzedaż wózków widłowych, baterii i części | REMGul
+title: Sprzedaż używanych wózków widłowych i części | REMGul
 opis: Sprzedaż używanych wózków widłowych, baterii trakcyjnych i części: łańcuchy, rolki, sterowniki, filtry. Stalowa Wola, Tarnobrzeg, Sandomierz.
 rysunek: paletowy
 powiazane: wynajem, regeneracja-akumulatorow, malowanie, przeglady-udt

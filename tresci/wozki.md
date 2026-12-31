@@ -528,7 +528,7 @@ typ: wozek
 nazwa: Wózki widłowe boczne czterokierunkowe
 h1: Wózki widłowe boczne i czterokierunkowe: serwis
 zajawka: Do rur, profili i drewna. Mają nietypową budowę, więc liczy się dobra diagnoza.
-title: Serwis wózków bocznych i czterokierunkowych | REMGul
+title: Serwis wózków widłowych bocznych i czterokierunkowych | REMGul
 opis: Serwis wózków widłowych bocznych i czterokierunkowych: skręt kół, wysuw masztu, hydraulika i opony. Typowe usterki i plan obsługi.
 rysunek: w-boczny
 zdjecie: serwis-wozek-widlowy-boczny-czterokierunkowy
@@ -654,7 +654,7 @@ opis: Podest nożycowy lub przegubowy nie podnosi? Typowe usterki platform roboc
 rysunek: w-podest
 zdjecie: platforma-robocza-podest-nozycowy
 alt: Nożycowa platforma robocza, podest ruchomy z barierkami
-fraza: serwis platform roboczych
+fraza: podesty ruchome usterki
 powiazane: regeneracja-akumulatorow, serwis-elektryka, serwis-hydrauliki, przeglady-udt
 poradniki: poradnik-bateria, poradnik-wyciek, poradnik-kody-bledow
 ---

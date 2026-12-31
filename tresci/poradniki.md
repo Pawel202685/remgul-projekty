@@ -1,9 +1,10 @@
 === poradnik-wozek-stanal
 typ: poradnik
-h1: Wózek widłowy stanął. Co sprawdzić, zanim zadzwonisz
+h1: Wózek widłowy nie jedzie lub nie podnosi. Co sprawdzić
 zajawka: Kilka prostych rzeczy, które czasem rozwiązują problem, i dane, które przyspieszą naprawę.
 title: Wózek widłowy nie jedzie lub nie podnosi. Co sprawdzić | REMGul
 opis: Wózek widłowy nie jedzie albo nie podnosi? Sprawdź bez narzędzi wyłącznik, wtyczkę, fotel, hamulec i bezpieczniki. Lista kroków i dane dla serwisu.
+fraza: wózek widłowy nie jedzie
 rysunek: elektronika
 dzial: Awarie
 usluga: uslugi
@@ -57,10 +58,11 @@ Z tymi danymi łatwiej ocenić, jakie części zabrać, więc rośnie szansa na 
 
 === poradnik-kody-bledow
 typ: poradnik
-h1: Kod błędu w wózku widłowym. Co oznacza i co zrobić
+h1: Kody błędów wózków widłowych. Co oznaczają i co robić
 zajawka: Jak odczytać komunikat, czego nie kasować i kiedy odstawić wózek.
 title: Kody błędów wózków widłowych: co oznaczają i co robić | REMGul
 opis: Wózek widłowy pokazuje kod błędu? Dowiedz się, jak go zapisać, jakie są najczęstsze grupy błędów i kiedy nie wolno dalej jeździć.
+fraza: kody błędów wózków widłowych
 rysunek: elektronika
 dzial: Awarie
 usluga: serwis-elektronika
@@ -106,10 +108,11 @@ Gdy kod wraca, gdy pojawia się kilka błędów naraz albo gdy wózek traci moc.
 
 === poradnik-opadajace-widly
 typ: poradnik
-h1: Widły same opadają. Najczęstsze przyczyny
+h1: Widły wózka widłowego same opadają. Najczęstsze przyczyny
 zajawka: Prosty test, możliwe przyczyny i moment, w którym trzeba odstawić wózek.
 title: Widły wózka widłowego same opadają: przyczyny | REMGul
 opis: Dlaczego widły wózka widłowego same opadają? Prosty test, najczęstsze przyczyny, zagrożenia i zakres naprawy siłownika oraz rozdzielacza.
+fraza: widły wózka widłowego same opadają
 rysunek: hydraulika
 dzial: Awarie
 usluga: serwis-hydrauliki
@@ -155,10 +158,11 @@ Nie pomyl opadania z różnicą wysokości między widłami. Gdy jedna strona je
 
 === poradnik-wyciek
 typ: poradnik
-h1: Wyciek oleju pod wózkiem widłowym. Co zrobić
+h1: Wyciek oleju z wózka widłowego. Co zrobić
 zajawka: Jak rozpoznać, co cieknie, jak zabezpieczyć miejsce i kiedy nie wolno jechać dalej.
 title: Wyciek oleju z wózka widłowego: co robić | REMGul
 opis: Plama pod wózkiem widłowym? Sprawdź, co cieknie: olej hydrauliczny, silnikowy, płyn hamulcowy czy elektrolit, i jak bezpiecznie postąpić.
+fraza: wyciek oleju z wózka widłowego
 rysunek: hydraulika
 dzial: Awarie
 usluga: serwis-hydrauliki
@@ -207,6 +211,7 @@ h1: Jak dbać o baterię trakcyjną wózka widłowego
 zajawka: Ładowanie, woda i czystość: plan na każdy dzień, tydzień i miesiąc.
 title: Jak dbać o baterię trakcyjną wózka widłowego | REMGul
 opis: Jak ładować baterię trakcyjną wózka widłowego, kiedy dolewać wodę i co sprawdzać co tydzień. Plan obsługi i najczęstsze błędy.
+fraza: bateria trakcyjna wózka widłowego
 rysunek: akumulatory
 dzial: Eksploatacja i przeglądy
 usluga: regeneracja-akumulatorow
@@ -264,6 +269,7 @@ h1: Codzienna kontrola wózka widłowego przed pracą
 zajawka: Lista na kilka minut, która pozwala wyłapać usterkę, zanim zatrzyma magazyn.
 title: Codzienna kontrola wózka widłowego: lista dla operatora | REMGul
 opis: Lista codziennej kontroli wózka widłowego: opony, widły, łańcuchy, hamulce, hydraulika i światła. Co sprawdzić przed zmianą i kiedy nie jechać.
+fraza: codzienna kontrola wózka widłowego
 rysunek: kola
 dzial: Eksploatacja i przeglądy
 usluga: serwis-mechaniczny
@@ -313,10 +319,11 @@ Obchód operatora nie zastępuje przeglądu konserwacyjnego. Konserwację wykonu
 
 === poradnik-lancuchy
 typ: poradnik
-h1: Widły i łańcuchy wózka widłowego. Kiedy je wymienić
+h1: Zużycie wideł i łańcuchów wózka widłowego. Kiedy je wymienić
 zajawka: Jak zmierzyć zużycie, na co patrzeć i czego nie wolno naprawiać.
 title: Zużycie wideł i łańcuchów wózka widłowego | REMGul
 opis: Jak sprawdzić grubość wideł i wydłużenie łańcucha w wózku widłowym, kiedy je wymienić i dlaczego wideł nie wolno spawać.
+fraza: zużycie wideł wózka widłowego
 rysunek: mechanika
 dzial: Eksploatacja i przeglądy
 usluga: serwis-mechaniczny
@@ -371,6 +378,7 @@ h1: Jakie opony do wózka widłowego wybrać
 zajawka: Pneumatyczne, pełne, bandaże i niebrudzące: porównanie i dobór do podłoża.
 title: Jakie opony do wózka widłowego? Porównanie | REMGul
 opis: Opony pneumatyczne, superelastyczne, bandaże i niebrudzące do wózków widłowych. Porównanie, dobór do podłoża i oznaki zużycia.
+fraza: jakie opony do wózka widłowego
 rysunek: kola
 dzial: Eksploatacja i przeglądy
 usluga: wymiana-kol
@@ -424,6 +432,7 @@ h1: Diagram udźwigu wózka widłowego. Jak go czytać
 zajawka: Dlaczego wózek o udźwigu 2 ton nie zawsze podniesie 2 tony.
 title: Diagram udźwigu wózka widłowego: jak go czytać | REMGul
 opis: Udźwig nominalny, środek ciężkości, wysokość i osprzęt. Jak czytać diagram udźwigu wózka widłowego i uniknąć przewrócenia.
+fraza: diagram udźwigu wózka widłowego
 rysunek: udt
 dzial: Eksploatacja i przeglądy
 usluga: wynajem
@@ -473,6 +482,7 @@ h1: Badanie UDT wózka widłowego. Jak się przygotować
 zajawka: Terminy, dokumenty i stan techniczny, które warto sprawdzić wcześniej.
 title: Badanie UDT wózka widłowego: terminy i dokumenty | REMGul
 opis: Jak często jest badanie UDT wózka widłowego, jakie dokumenty przygotować i co sprawdzić w wózku. Terminy z rozporządzenia i lista kontrolna.
+fraza: badanie UDT wózka widłowego
 rysunek: udt
 dzial: Eksploatacja i przeglądy
 usluga: przeglady-udt
@@ -535,6 +545,7 @@ h1: Wózek widłowy na gaz. Zasady bezpiecznej pracy
 zajawka: Wymiana butli, zapach gazu, praca w hali i codzienna kontrola instalacji LPG.
 title: Wózek widłowy na gaz LPG: wymiana butli i bezpieczeństwo | REMGul
 opis: Jak bezpiecznie wymienić butlę LPG w wózku widłowym, co zrobić, gdy czujesz gaz, i o czym pamiętać w hali. Praktyczny poradnik.
+fraza: wózek widłowy na gaz
 rysunek: gaz
 dzial: Eksploatacja i przeglądy
 usluga: instalacje-gazowe
@@ -586,6 +597,7 @@ h1: Wózek widłowy zimą. Jak go przygotować
 zajawka: Bateria, olej, gaz, opony i światła: co zmienia mróz.
 title: Wózek widłowy zimą: bateria, olej, LPG i opony | REMGul
 opis: Jak przygotować wózek widłowy do zimy. Pojemność baterii na mrozie, olej hydrauliczny, gaz LPG, opony i praca na śliskim placu.
+fraza: wózek widłowy zimą
 rysunek: akumulatory
 dzial: Eksploatacja i przeglądy
 usluga: uslugi
@@ -643,6 +655,7 @@ h1: Melex po zimie. Jak przygotować go do sezonu
 zajawka: Bateria, opony, hamulce i instalacja: co obejrzeć przed pierwszym wyjazdem.
 title: Melex po zimie: przygotowanie do sezonu krok po kroku | REMGul
 opis: Co sprawdzić w Melexie po zimie: akumulatory, opony, hamulce, przewody i światła. Lista kontrolna i zasady zimowania pojazdu.
+fraza: melex po zimie
 rysunek: melex
 dzial: Eksploatacja i przeglądy
 usluga: melexy
@@ -696,6 +709,7 @@ h1: Jak kupić używany wózek widłowy
 zajawka: Co obejrzeć, o co zapytać i jakich dokumentów wymagać.
 title: Jak kupić używany wózek widłowy? Lista kontrolna | REMGul
 opis: Na co zwrócić uwagę przy zakupie używanego wózka widłowego: maszt, bateria, hydraulika, motogodziny i dokumenty UDT. Lista kontrolna.
+fraza: jak kupić używany wózek widłowy
 rysunek: mechanika
 dzial: Zakup i wynajem
 usluga: sprzedaz
@@ -755,6 +769,7 @@ h1: Wózek widłowy elektryczny, na gaz czy diesel
 zajawka: Porównanie napędów i pytania, które ułatwiają wybór.
 title: Wózek widłowy elektryczny, gazowy czy diesel? | REMGul
 opis: Porównanie wózków widłowych elektrycznych, gazowych i diesla: gdzie się sprawdzają, koszty, spaliny, tankowanie i serwis. Jak wybrać napęd.
+fraza: wózek widłowy elektryczny czy diesel
 rysunek: paletowy
 dzial: Zakup i wynajem
 usluga: wynajem
@@ -804,6 +819,7 @@ h1: Wynajem, leasing czy zakup wózka widłowego
 zajawka: Co się opłaca przy pracy sezonowej, stałej i na czas naprawy.
 title: Wynajem, leasing czy zakup wózka widłowego? | REMGul
 opis: Porównanie wynajmu, leasingu i zakupu wózka widłowego. Kiedy co się opłaca, co sprawdzić w umowie i jak policzyć koszt.
+fraza: wynajem czy zakup wózka widłowego
 rysunek: paletowy
 dzial: Zakup i wynajem
 usluga: wynajem
