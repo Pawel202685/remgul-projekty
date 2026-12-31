@@ -1,0 +1,94 @@
+/* Podstrony: usługi, rodzaje wózków, poradniki, miasta. Podstawy są w styl.css i glowna.css. */
+.gora nav{gap:1.35rem}
+.gora nav a{white-space:nowrap}
+.gora nav a[aria-current]{border-color:var(--zolty)}
+
+/* Nagłówek ze ścieżką */
+.tyt h1{letter-spacing:-.01em}
+.okr{font-size:1rem;margin-bottom:1.4rem}
+.okr ol{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.2rem .6rem;color:var(--jasny)}
+.okr li+li::before{content:"/";margin-right:.6rem;color:var(--zolty)}
+.tyt-t{margin-top:1.8rem}
+.tyt a.btn{color:var(--granat)}
+
+/* Artykuł */
+.art{max-width:46rem;min-width:0}
+.art h2{font-size:clamp(1.95rem,3vw,2.5rem);margin:3rem 0 1rem;scroll-margin-top:7.5rem;letter-spacing:0}
+.art>h2:first-child,.art>p:first-child{margin-top:0}
+.art>p:first-child{font-size:1.25rem;line-height:1.5}
+.art ol{padding-left:1.6rem}
+.art li::marker{color:var(--nieb-t);font-weight:700}
+.uwaga{background:var(--zolty);border:0;border-radius:0;color:var(--granat);padding:1.3rem 1.5rem}
+.uwaga a{color:inherit}
+.tab{overflow-x:auto;margin:1.4rem 0 1.8rem;border-top:3px solid var(--granat)}
+table{border-collapse:collapse;width:100%;line-height:1.45}
+.szer{min-width:38rem}
+th,td{text-align:left;vertical-align:top;padding:.8rem 1.25rem .8rem 0;border-bottom:1px solid #b9c7d3}
+thead th{font:700 1.25rem/1.2 var(--tyt);color:var(--granat);border-color:var(--granat)}
+tbody th{font-weight:600;color:var(--granat);width:38%}
+.szer tbody th{width:auto}
+.art .pyt-p h3{margin:0}
+.art .pyt-p details p{margin:0}
+.ukl{grid-template-columns:minmax(0,46rem) minmax(0,18.5rem)}
+.ukl aside{border:0;border-top:3px solid var(--granat);border-radius:0;background:none;padding:1.25rem 0 0;gap:1.1rem;max-height:calc(100vh - 8rem);overflow-y:auto}
+.ukl aside strong{font:700 1.5rem/1.2 var(--tyt);color:var(--granat)}
+.ukl aside ul{list-style:none;padding:0;margin-top:.6rem;line-height:1.35}
+.ukl aside li{padding:.32rem 0}
+.ukl aside li a{color:var(--tekst);text-decoration-color:#b9c7d3;text-underline-offset:3px}
+.ukl aside li a:hover{text-decoration-color:var(--granat)}
+
+/* Spis usług, rodzajów wózków i poradników */
+.spis{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(2rem,5vw,4.5rem)}
+.spis>a{--tlo:#fff;display:flex;gap:1.75rem;align-items:center;padding:1.4rem 0;border-top:2px solid var(--granat);color:inherit;text-decoration:none}
+.spis .rysu,.spis .melex{flex:none;width:7.5rem;height:auto;color:var(--granat)}
+.spis .rysu .d{display:none}
+.spis strong{display:block;font:700 1.75rem/1.08 var(--tyt);color:var(--granat)}
+.spis span span{display:block;color:var(--cichy);margin-top:.35rem;line-height:1.45}
+.spis>a:hover strong{text-decoration:underline;text-decoration-color:var(--zolty);text-decoration-thickness:.12em;text-underline-offset:.15em}
+.dzial .spis>a{align-items:flex-start}
+.dzial+.dzial{margin-top:clamp(3rem,6vw,5rem)}
+.dzial h2{margin-bottom:1.6rem;scroll-margin-top:7.5rem}
+
+/* Powiązane */
+.powi{display:grid;grid-template-columns:1fr 1fr;gap:3rem clamp(2rem,5vw,4.5rem)}
+.powi h2{font-size:clamp(1.9rem,3vw,2.5rem);margin-bottom:1.3rem}
+.odn{list-style:none;padding:0;margin-bottom:1.4rem}
+.odn li{padding:.95rem 0;border-top:1px solid #b9c7d3}
+.odn a,.odn strong{font:700 1.4rem/1.15 var(--tyt);color:var(--granat);text-decoration-color:var(--zolty);text-decoration-thickness:2px;text-underline-offset:4px}
+.odn span{display:block;color:var(--cichy);margin-top:.3rem;line-height:1.45}
+.kont{display:grid;grid-template-columns:1fr 1.15fr;gap:3rem;align-items:center}
+.kont p{margin-top:1rem}
+.mapka{margin:2.5rem 0}
+.mapka figcaption{color:var(--cichy);font-size:1rem;margin-top:.8rem}
+
+/* Stopka: rodzaje wózków, serwis, miasta */
+.dol .w{grid-template-columns:1.35fr 1.15fr 1fr 1fr;gap:2.5rem}
+.dol .dol-f p{margin-bottom:1rem}
+.dol ul{line-height:1.4}
+.dol li{padding:.24rem 0}
+.dol .w strong{display:block;font:700 1.4rem/1.2 var(--tyt);margin-bottom:.6rem}
+.dol .w .dol-n{margin-top:1.8rem}
+
+@media(min-width:1001px) and (max-width:1240px){.gora .w{gap:1rem}.gora nav{gap:.95rem}.gora nav a{font-size:1rem}.gora .znak img{height:66px}.gora .btn{padding:.8rem .9rem}}
+@media(max-width:1000px){
+.gora nav a[aria-current]{border-color:#ffffff22;color:var(--zolty)}
+.ukl{grid-template-columns:1fr}
+.ukl aside{order:-1;max-height:none}
+.ukl aside>p,.ukl aside>.btn{display:none}
+.ukl aside ul{columns:2;column-gap:2rem}
+.ukl aside li{break-inside:avoid}
+.dol .w{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+.spis,.powi,.kont{grid-template-columns:1fr}
+.spis>a{gap:1.1rem;padding:1.15rem 0;align-items:flex-start}
+.spis .rysu,.spis .melex{width:4.75rem}
+.spis strong{font-size:1.5rem}
+.ukl{gap:2rem}
+.ukl aside ul{columns:1}
+.art h2{margin-top:2.4rem}
+th,td{padding-right:.9rem}
+.dol .w>div:nth-child(2){grid-column:auto}
+.dol .w>.dol-f{grid-column:1/-1}
+.dol a{overflow-wrap:anywhere}
+}
