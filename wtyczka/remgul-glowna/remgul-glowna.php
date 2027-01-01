@@ -2,7 +2,7 @@
 /**
  * Plugin Name: REMGul – nowa strona główna i podstrony
  * Description: Nowa strona główna, rozbudowane podstrony i pełne logo z grudnia 2026. Wyłączenie tej wtyczki od razu przywraca poprzednie strony i poprzednie logo. Działa razem z wtyczką „REMGul – wygląd strony”.
- * Version: 2.2.1
+ * Version: 2.2.2
  * Requires PHP: 7.2
  * Text Domain: remgul
  */

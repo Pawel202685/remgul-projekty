@@ -20,7 +20,7 @@ function remgul_go_glowa( $h ) {
 	$i = REMGUL_GL_URL . 'img/';
 	$o = remgul_go_obraz();
 	$n = preg_replace( array(
-		'~\s*<link rel="(?:shortcut )?icon"[^>]*>~',
+		'~\s*<link rel="(?:shortcut |alternate )?icon"[^>]*>~',
 		'~\s*<link rel="apple-touch-icon[^>]*>~',
 		'~\s*<meta (?:property|name)="(?:og:image(?::[a-z]+)?|twitter:image)"[^>]*>~',
 	), '', $g );
@@ -97,3 +97,19 @@ add_action( 'wp_head', function () {
 		echo '<meta name="google-site-verification" content="8IZDIsOXVEup_3N3ic9IqXGruOaI4SkZJ1ylwhoY6U4">' . "\n";
 	}
 }, 1 );
+
+/* Plik favicon.ico w głównym katalogu strony. Google i przeglądarki szukają go pod stałym adresem. Cudzego pliku nie rusza. */
+function remgul_go_favicon() {
+	$z  = REMGUL_GL_DIR . 'img/favicon.ico';
+	$do = ABSPATH . 'favicon.ico';
+	if ( ! file_exists( $do ) && is_readable( $z ) && is_writable( ABSPATH ) ) {
+		copy( $z, $do );
+	}
+}
+add_action( 'admin_init', 'remgul_go_favicon' );
+register_deactivation_hook( REMGUL_GL_DIR . 'remgul-glowna.php', function () {
+	$do = ABSPATH . 'favicon.ico';
+	if ( file_exists( $do ) && md5_file( $do ) === md5_file( REMGUL_GL_DIR . 'img/favicon.ico' ) ) {
+		unlink( $do );
+	}
+} );
